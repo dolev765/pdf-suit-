@@ -1,0 +1,19 @@
+================================================================================
+  ROOT-IMAGES-LABELS — Bilddateien im Projektroot (Kopien/Duplikate)
+  Originale und vollständige Labels: images/IMAGE-MANIFEST.txt und images/LABELS.txt
+  Siehe FILE-INDEX.txt Abschnitt 5 (Root-Kopien).
+================================================================================
+
+IMG-20251211-WA0001.jpg     Zusatz — WhatsApp-Anhang 11. Dez. 2025 (Chat Kontext UCAL/Parmalat). Original: images/
+IMG-20251211-WA0002.jpg     Zusatz — WhatsApp-Anhang 11. Dez. 2025. Original: images/
+IMG-20251211-WA0003.jpg     Zusatz — WhatsApp-Anhang 11. Dez. 2025. Original: images/
+IMG-20251219-WA0010.jpg     Bild 20 — Beschädigte/durchstochene Pakete (19. Dez. 2025). Original: images/
+IMG-20251225-WA0001.jpg     Bild 21 — Verdorbene Milch (25. Dez. 2025). Original: images/
+IMG-20251225-WA0003.jpg     Bild 22 — Kontaminiertes Produkt (25. Dez. 2025). Original: images/
+IMG-20251225-WA0005.jpg     Bild 23 — Ungenießbares Produkt (25. Dez. 2025). Original: images/
+IMG-20251225-WA0007.jpg     Bild 24 — Weiteres mangelhaftes Produkt (25. Dez. 2025). Original: images/
+WhatsApp Image 2026-02-01 at 12.47.43.jpeg        Weitere WhatsApp-Screenshots (1. Feb. 2026); nicht in TEIL 5.
+WhatsApp Image 2026-02-01 at 12.47.43 (1).jpeg     Wie oben.
+WhatsApp Image 2026-02-01 at 12.47.43 (2).jpeg     Wie oben.
+
+================================================================================

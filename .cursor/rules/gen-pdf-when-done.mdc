@@ -1,0 +1,17 @@
+---
+description: Generate PDF after report changes are done
+globs: Verbraucherschutz*.html report-styles.css
+alwaysApply: false
+---
+
+# Generate PDF When Report Is Done
+
+After completing edits to the Verbraucherschutz report (HTML or report styles), **always run the PDF script** so the PDF is up to date:
+
+1. From project root `c:\settelment`, run:
+   ```powershell
+   .\PDF-erzeugen.ps1
+   ```
+2. Confirm output: `PDF gespeichert: ...\Verbraucherschutz-Verstossbericht.pdf`
+
+Do this at the end of the session when report-related work is finished (e.g. after integrating emails, WhatsApp, images, or TEIL changes).

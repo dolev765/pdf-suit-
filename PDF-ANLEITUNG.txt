@@ -1,0 +1,50 @@
+================================================================================
+  FILE: Anleitung PDF-Erstellung (manuell Browser / automatisch PDF-erzeugen.ps1). Siehe FILE-INDEX.txt
+  VERBRAUCHERSCHUTZ-VERSTOSSBERICHT — ALS PDF SPEICHERN
+================================================================================
+
+Option 1 — Browser (empfohlen)
+--------------------------------
+1. Öffnen Sie die Datei im Ordner:
+   Verbraucherschutz-Verstoßbericht.html
+   (Doppelklick oder Rechtsklick → Öffnen mit → Chrome / Edge / Firefox)
+
+2. Oben auf den Button „Als PDF speichern / Drucken“ klicken.
+
+3. Im Druckdialog:
+   - Ziel: „Als PDF speichern“ (oder „Save as PDF“) wählen
+   - Layout: Hochformat
+   - Margins: Standard oder „Minimum“
+   - Hintergrundgrafiken: aktivieren (wichtig für Darstellung)
+   - Speichern
+
+Die Bilder und E-Mail-Referenzen werden mit ausgedruckt. Alle Beweise liegen
+zusätzlich in den Ordnern images/ und emails/.
+
+
+Option 2 — Python (falls installiert)
+--------------------------------------
+Wenn Sie Python und weasyprint haben:
+  pip install weasyprint
+  weasyprint Verbraucherschutz-Verstoßbericht.html Verbraucherschutz-Verstoßbericht.pdf
+
+Alternativ mit wkhtmltopdf (von https://wkhtmltopdf.org/):
+  wkhtmltopdf Verbraucherschutz-Verstoßbericht.html Verbraucherschutz-Verstoßbericht.pdf
+
+
+Automatisches PDF (Windows)
+----------------------------
+Im Ordner ausfuehren:
+  .\PDF-erzeugen.ps1
+Erzeugt: Verbraucherschutz-Verstossbericht.pdf (ASCII-Name, damit zuverlaessig).
+
+
+Backup & Quellen
+----------------
+- BACKUP/     = Vollständige Kopie aus repo_temp + OLD BACKUPS
+- images/     = 29 Bildbeweise (integriert im Bericht)
+- emails/     = 28 E-Mail-Dateien (.eml)
+- data/       = EML-Extrakte (Markdown) der 3 formellen Mitteilungen
+- consumer-violations-evidence/ = Klon von GitHub (https://github.com/DolevT-Optimfreiheit/consumer-violations-evidence)
+
+================================================================================

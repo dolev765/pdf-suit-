@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Generated PDFs
+*.pdf
+!package.json
+
+# Build outputs
+dossier-generation/Gerichtsdossier-Power-Dossier.html
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.local
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Assets folder (user uploaded images)
+assets/
+
+# Processed images (can be regenerated)
+images/processed/

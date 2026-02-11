@@ -1,0 +1,143 @@
+================================================================================
+  IMAGE-MANIFEST — Jedes Bild mit exakter Bezeichnung (Label)
+  Alle Bilddateien in images/ — Vollständige Liste für TEIL 5 und Zusatzbeweise.
+  Siehe auch LABELS.txt und ../FILE-INDEX.txt
+================================================================================
+
+CHECKLIST — Alle Bilddateien (29 Bilder + 3 Nicht-Bilder)
+  Bild 1–24:  inbox_harassment_confirm_cancel.png | revolut_transactions_charge_refund_1..5.png |
+              shipping_policy_item12_back_down_feb2026.png | shipping_policy_pre_full_page.png |
+              shipping_policy_pre_hidden_clause.png | WhatsApp Image 2026-01-20 at 14.16.30 (1).jpeg |
+              WhatsApp Image 2026-01-20 at 15.21.08 (1).jpeg | WhatsApp Image 2026-01-21 at 19.16.03 (1).jpeg |
+              WhatsApp Image 2026-01-21 at 19.21.13 (1).jpeg | surcharge proof smaller order older.PNG |
+              surcharge proof.PNG | WhatsApp Image 2026-01-16 at 00.40.52.jpeg |
+              WhatsApp Image 2026-01-16 at 00.41.58.jpeg | WhatsApp Image 2026-01-16 at 00.43.01 (1).jpeg |
+              WhatsApp Image 2026-01-16 at 00.43.39.jpeg | IMG-20251219-WA0010.jpg |
+              IMG-20251225-WA0001.jpg | IMG-20251225-WA0003.jpg | IMG-20251225-WA0005.jpg | IMG-20251225-WA0007.jpg
+  Zusatz (5): WhatsApp Image 2026-01-16 at 00.45.18.jpeg | 2026-01-26-Call_Log_Made_in_Market_Screenshot.jpeg |
+              IMG-20251211-WA0001.jpg | IMG-20251211-WA0002.jpg | IMG-20251211-WA0003.jpg
+  Sonstige:    .gitkeep | LABELS.txt | IMAGE-MANIFEST.txt
+
+================================================================================
+
+--- BILD 1 (TEIL 5) ---
+  Datei: inbox_harassment_confirm_cancel.png
+  Label: Posteingang — wiederholte Bestätigungs- und Stornierungs-E-Mails (Jan. 2026); Bestellungen #16142, #16144, #16161, #16245; Beleg für systematisches Muster widersprüchlicher Kommunikation (§ 242 BGB, Art. 8 RL 2005/29/EG).
+
+--- BILD 2 (TEIL 5) ---
+  Datei: revolut_transactions_charge_refund_1.png
+  Label: Revolut-Transaktionen — Abbuchungen und Rückerstattungen 16.–26. Jan. 2026; -473,85 EUR, +123,20 EUR, doppelte Abbuchungen; Beleg für Abbuchungs-/Rückerstattungsmuster.
+
+--- BILD 3 (TEIL 5) ---
+  Datei: revolut_transactions_charge_refund_2.png
+  Label: Revolut-Transaktionen — 24. Jan.: zwei Abbuchungen -123,20 EUR, Rückerstattung +473,85 EUR; Beleg für Abbuchungs-/Rückerstattungszyklus.
+
+--- BILD 4 (TEIL 5) ---
+  Datei: revolut_transactions_charge_refund_3.png
+  Label: Revolut-Transaktionen — 25.–28. Jan. Abbuchungs-/Rückerstattungszyklus; 25. Jan. -123,20 EUR, 27. Jan. +123,20 EUR ×2, 28. Jan. +123,20 EUR.
+
+--- BILD 5 (TEIL 5) ---
+  Datei: revolut_transactions_charge_refund_4.png
+  Label: Revolut-Transaktionen — 24.–25. Jan.: doppelte Abbuchungen -123,20 EUR, Rückerstattung +473,85 EUR, weitere Abbuchung -123,20 EUR.
+
+--- BILD 6 (TEIL 5) ---
+  Datei: revolut_transactions_charge_refund_5.png
+  Label: Revolut-Transaktionen — 1. Feb. 2026: Rückerstattung +123,20 EUR „bevorstehend“ (erwartet 6. Feb.); kürzliche Abbuchung -123,20 EUR; Beleg für Mitteleinbehaltung.
+
+--- BILD 7 (TEIL 5) ---
+  Datei: shipping_policy_item12_back_down_feb2026.png
+  Label: Versandrichtlinie madeinmarket.eu (Feb. 2026) — Punkt 12 (Aufschlagsklausel) wieder ans Ende verschoben; Klausel in minimaler Prominenz (§ 312j BGB, § 305c BGB).
+
+--- BILD 8 (TEIL 5) ---
+  Datei: shipping_policy_pre_full_page.png
+  Label: Versandrichtlinie — Vollständige Seite; Punkt 12 (Schwer-/Sperrgut-Aufschlag) in Mikrotext am Ende; VOR-Zustand.
+
+--- BILD 9 (TEIL 5) ---
+  Datei: shipping_policy_pre_hidden_clause.png
+  Label: Versandrichtlinie — Ausschnitt versteckte Aufschlagsklausel; zusätzliche Gebühren „nach Bestellaufgabe mitgeteilt“ (§ 312j BGB).
+
+--- BILD 10 (TEIL 5) ---
+  Datei: WhatsApp Image 2026-01-20 at 14.16.30 (1).jpeg
+  Label: AGB/Versandrichtlinie — Werbung „Kostenloser Versand“ ab 99 EUR; zugleich Hinweis auf nachträgliche Gebühren (§ 5 UWG, Drip Pricing).
+
+--- BILD 11 (TEIL 5) ---
+  Datei: WhatsApp Image 2026-01-20 at 15.21.08 (1).jpeg
+  Label: Versandrichtlinie NACH Verzugserklärung — Aufschlagsklausel (Punkt 12) an prominentere Stelle verschoben; „nach Bestellaufgabe“ unverändert.
+
+--- BILD 12 (TEIL 5) ---
+  Datei: WhatsApp Image 2026-01-21 at 19.16.03 (1).jpeg
+  Label: Versandrichtlinie/AGB — Zusatzscreenshot 21. Jan. 2026 (Kontext Versandkosten/Klausel).
+
+--- BILD 13 (TEIL 5) ---
+  Datei: WhatsApp Image 2026-01-21 at 19.21.13 (1).jpeg
+  Label: Versandrichtlinie/AGB — Zusatzscreenshot 21. Jan. 2026 (Kontext Versandkosten/Klausel).
+
+--- BILD 14 (TEIL 5) ---
+  Datei: surcharge proof smaller order older.PNG
+  Label: Aufschlagsnachweis — kleinere/ältere Bestellung; gleiches Muster: Gesamtpreis nicht auf Button, Gebühr nach Bestellaufgabe (§ 312j BGB, § 312a Abs. 3 BGB).
+
+--- BILD 15 (TEIL 5) ---
+  Datei: surcharge proof.PNG
+  Label: Aufschlagsnachweis — Bestellung #16045; nach Zahlung auferlegter Aufschlag; Gesamtpreis vor Zahlung nicht auf Bestellbutton angezeigt (§ 312j BGB).
+
+--- BILD 16 (TEIL 5) ---
+  Datei: WhatsApp Image 2026-01-16 at 00.40.52.jpeg
+  Label: WhatsApp 16. Jan. 00:40 — Mitteilung über Aufschlag (150 EUR) nach bereits geleisteter Zahlung (473,85 EUR) (§ 312a Abs. 3 BGB).
+
+--- BILD 17 (TEIL 5) ---
+  Datei: WhatsApp Image 2026-01-16 at 00.41.58.jpeg
+  Label: WhatsApp 16. Jan. 00:41 — Zahlungsbestätigung Revolut 473,85 EUR; Nachweis vollständige Zahlung vor Aufschlagsforderung.
+
+--- BILD 18 (TEIL 5) ---
+  Datei: WhatsApp Image 2026-01-16 at 00.43.01 (1).jpeg
+  Label: WhatsApp 16. Jan. 00:43 — Bestelldetails Bestellung #16045 mit nachträglich angewendeter Versandgebühr/Aufschlag.
+
+--- BILD 19 (TEIL 5) ---
+  Datei: WhatsApp Image 2026-01-16 at 00.43.39.jpeg
+  Label: WhatsApp 16. Jan. 00:43 — Bestellaufstellung mit Aufschlag und Restbetrag nach Zahlung von 473,85 EUR; Gesamtpreis nicht vor Klick sichtbar.
+
+--- BILD 20 (TEIL 5) ---
+  Datei: IMG-20251219-WA0010.jpg
+  Label: Foto 19. Dez. 2025 — Beschädigte/durchstochene Pakete (ca. fünf Pakete); Liefermangel (§ 433 BGB).
+
+--- BILD 21 (TEIL 5) ---
+  Datei: IMG-20251225-WA0001.jpg
+  Label: Foto 25. Dez. 2025 — Verdorbene Milch; mangelhaftes Produkt (§ 433 BGB).
+
+--- BILD 22 (TEIL 5) ---
+  Datei: IMG-20251225-WA0003.jpg
+  Label: Foto 25. Dez. 2025 — Kontaminiertes Produkt (nicht identifizierbarer schwarzer Klebstoff); Liefermangel (§ 433 BGB).
+
+--- BILD 23 (TEIL 5) ---
+  Datei: IMG-20251225-WA0005.jpg
+  Label: Foto 25. Dez. 2025 — Ungenießbares Produkt; Verbraucheranfrage „Ist das trinkbar?“; Qualitätsmangel (§ 433 BGB).
+
+--- BILD 24 (TEIL 5) ---
+  Datei: IMG-20251225-WA0007.jpg
+  Label: Foto 25. Dez. 2025 — Weiteres mangelhaftes Produkt; Teil der Lieferung mit Qualitätsmängeln (§ 433 BGB).
+
+--- ZUSATZ (nicht in 24 gezählt) ---
+  Datei: WhatsApp Image 2026-01-16 at 00.45.18.jpeg
+  Label: WhatsApp 16. Jan. 00:45 — Weitere Bestell-/Zahlungsdetails zu Bestellung #16045 (Aufschlag/Kontext).
+
+  Datei: 2026-01-26-Call_Log_Made_in_Market_Screenshot.jpeg
+  Label: Screenshot 26. Jan. 2026 — Anrufprotokoll (Call Log) Made in Market; einzelner Anrufversuch ohne schriftliche Antwort (Verzugskontext).
+
+  Datei: IMG-20251211-WA0001.jpg
+  Label: WhatsApp 11. Dez. 2025 — Anhang aus Chat (Made in Market an Verbraucher); Kontext UCAL/Parmalat/Ersatzprodukt.
+
+  Datei: IMG-20251211-WA0002.jpg
+  Label: WhatsApp 11. Dez. 2025 — Anhang aus Chat; Kontext Produkt/Kommunikation.
+
+  Datei: IMG-20251211-WA0003.jpg
+  Label: WhatsApp 11. Dez. 2025 — Anhang aus Chat; Kontext Produkt/Kommunikation.
+
+--- NICHT-BILDER in images/ ---
+  .gitkeep     Platzhalter (leer) für Versionskontrolle.
+  00-INDEX-BY-FILENAME.txt  Schnellnachschlag: eine Zeile pro Bild „Dateiname | Label“ (29 Zeilen).
+  LABELS.txt   Kurzreferenz Bildnummer → Beschreibung.
+  IMAGE-MANIFEST.txt  Dieses Dokument — vollständige Labels aller Bilder.
+
+================================================================================
+  ENDE IMAGE-MANIFEST
+================================================================================

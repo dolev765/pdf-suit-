@@ -1,0 +1,40 @@
+================================================================================
+  INDEX — emails/ (.eml Archiv)
+  Kurzreferenz: Inhalt/Label pro E-Mail. Vollständiger Index: ../FILE-INDEX.txt
+================================================================================
+
+FORMELLE RECHTLICHE MITTEILUNGEN (Verbraucher → Händler)
+  ORDER #16045 – 246 LITERS – DECLARATION OF DEFAULT (VERZUG) ... - 2026-01-20 1526.eml   Verzugserklärung (TEIL 2 Dok. 1)
+  ORDER #16045 REJECTION OF UNILATERAL REFUND - NOTICE OF REGULATORY ACTION ... - 2026-01-20 1817.eml  Ablehnung Rückerstattung (TEIL 2 Dok. 2)
+  Binding Confirmation – Reinstated Subscription Agreement ... - 2026-01-22 0800.eml   Verbindliche Bestätigung (TEIL 2 Dok. 3)
+
+BESTELLBESTÄTIGUNGEN / STORNIERUNGEN (Händler)
+  Order #15073 confirmed - 2025-11-19 | Order #15179 confirmed - 2025-11-26 | Order #15341 confirmed - 2025-12-03
+  Order #15977 confirmed - 2026-01-10 | Order #15977 has been canceled - 2026-01-15
+  Order #16045 confirmed - 2026-01-16 | Order #16045 has been canceled - 2026-01-20
+  Order #16142 confirmed/canceled - 2026-01-24 | Order #16144 confirmed/canceled - 2026-01-24
+  Order #16161 confirmed/canceled - 2026-01-25 | Order #16245 confirmed/canceled - 2026-01-31
+
+ABO / UPDATES / VERSAND
+  Subscription order #15073 confirmed - 2025-11-19 | Subscription order #15977 confirmed - 2026-01-10
+  Your Order #15073/15977/16045 has been updated (versch. Daten)
+  Your next subscription order is coming up (mehrere Daten)
+  Your subscription was successfully canceled - 2025-12-07
+  Your order #15073/15179/15341 is on its way! - 2025-12-15
+
+MARKETING / WARENKORB / SONSTIGES
+  Forgot to complete your purchase (2025-11-17, 2026-01-13, 2026-01-16)
+  Now with a 20% discount! - 2025-11-18 | Now with 5% off! (2026-01-14, 2026-01-16)
+  Last Chance for Christmas Delivery - 2025-12-12 | Countdown to Delivery Cutoff - 2025-11-28
+  Message from Made in Market Orders 15073 and 15179 – Estimated Dispatch Date - 2025-11-26
+  Payment couldn't be processed for your upcoming subscription order - 2026-01-17
+  582527 is your code - 2026-01-26 | 630831 is your code - 2026-01-10
+
+KUNDENNACHRICHTEN (Re: New customer message / Re: Order)
+  Re: New customer message on November 17, 2025 (Dolev/Support, mehrere Daten)
+  Re: Order #15341 confirmed - 2025-12-03 | Re: Your Order #15073 has been updated - 2025-11-20
+  Order Adjustment for This Week - 2025-12-08
+
+  .gitkeep   Platzhalter
+
+================================================================================

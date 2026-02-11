@@ -1,0 +1,40 @@
+================================================================================
+  00-INDEX-BY-FILENAME — Jedes Bild: Dateiname | Einzeiler-Label
+  Schnellnachschlag: Dateiname suchen → Label in dieser Zeile. Siehe IMAGE-MANIFEST.txt für Volltext.
+================================================================================
+  Format: DATEINAME | LABEL
+================================================================================
+
+inbox_harassment_confirm_cancel.png | Bild 1 — Posteingang: Bestätigen/Stornieren-Bombardement (Jan. 2026) § 242 BGB, Art. 8 RL 2005/29/EG
+revolut_transactions_charge_refund_1.png | Bild 2 — Revolut Abbuchungen/Rückerstattungen 16.–26. Jan. 2026
+revolut_transactions_charge_refund_2.png | Bild 3 — Revolut 24. Jan. Abbuchungen und Rückerstattung +473,85 EUR
+revolut_transactions_charge_refund_3.png | Bild 4 — Revolut 25.–28. Jan. Abbuchungs-/Rückerstattungszyklus
+revolut_transactions_charge_refund_4.png | Bild 5 — Revolut 24.–25. Jan. Abbuchungen und Rückerstattung
+revolut_transactions_charge_refund_5.png | Bild 6 — Revolut bevorstehende Rückerstattung / Einbehalt (1. Feb. 2026)
+shipping_policy_item12_back_down_feb2026.png | Bild 7 — Versandrichtlinie Feb. 2026 Punkt 12 wieder unten § 312j/305c BGB
+shipping_policy_pre_full_page.png | Bild 8 — Versandrichtlinie Vollseite Punkt 12 Mikrotext (VOR)
+shipping_policy_pre_hidden_clause.png | Bild 9 — Versandrichtlinie versteckte Aufschlagsklausel § 312j BGB
+WhatsApp Image 2026-01-20 at 14.16.30 (1).jpeg | Bild 10 — AGB Werbung „Kostenloser Versand“ ab 99 EUR § 5 UWG
+WhatsApp Image 2026-01-20 at 15.21.08 (1).jpeg | Bild 11 — Versandrichtlinie NACH Klausel nach oben
+WhatsApp Image 2026-01-21 at 19.16.03 (1).jpeg | Bild 12 — Versandrichtlinie/AGB Zusatz 21. Jan. 2026
+WhatsApp Image 2026-01-21 at 19.21.13 (1).jpeg | Bild 13 — Versandrichtlinie/AGB Zusatz 21. Jan. 2026
+surcharge proof smaller order older.PNG | Bild 14 — Aufschlagsnachweis kleinere/ältere Bestellung § 312j/312a Abs.3 BGB
+surcharge proof.PNG | Bild 15 — Aufschlagsnachweis #16045 Gesamtpreis nicht auf Button § 312j BGB
+WhatsApp Image 2026-01-16 at 00.40.52.jpeg | Bild 16 — WhatsApp 16. Jan. 00:40 Mitteilung Aufschlag nach Zahlung § 312a Abs.3 BGB
+WhatsApp Image 2026-01-16 at 00.41.58.jpeg | Bild 17 — WhatsApp 16. Jan. 00:41 Zahlungsbestätigung Revolut 473,85 EUR
+WhatsApp Image 2026-01-16 at 00.43.01 (1).jpeg | Bild 18 — WhatsApp 16. Jan. 00:43 Bestelldetails Aufschlag angewendet
+WhatsApp Image 2026-01-16 at 00.43.39.jpeg | Bild 19 — WhatsApp 16. Jan. 00:43 Bestellaufstellung Restbetrag nach Zahlung
+IMG-20251219-WA0010.jpg | Bild 20 — Beschädigte/durchstochene Pakete 19. Dez. 2025 § 433 BGB
+IMG-20251225-WA0001.jpg | Bild 21 — Verdorbene Milch 25. Dez. 2025 § 433 BGB
+IMG-20251225-WA0003.jpg | Bild 22 — Kontaminiertes Produkt 25. Dez. 2025 § 433 BGB
+IMG-20251225-WA0005.jpg | Bild 23 — Ungenießbares Produkt 25. Dez. 2025 § 433 BGB
+IMG-20251225-WA0007.jpg | Bild 24 — Weiteres mangelhaftes Produkt 25. Dez. 2025 § 433 BGB
+WhatsApp Image 2026-01-16 at 00.45.18.jpeg | Zusatz — WhatsApp 16. Jan. 00:45 weitere Bestell-/Zahlungsdetails #16045
+2026-01-26-Call_Log_Made_in_Market_Screenshot.jpeg | Zusatz — Anrufprotokoll Made in Market 26. Jan. 2026
+IMG-20251211-WA0001.jpg | Zusatz — WhatsApp 11. Dez. 2025 Anhang Chat UCAL/Parmalat
+IMG-20251211-WA0002.jpg | Zusatz — WhatsApp 11. Dez. 2025 Anhang Chat
+IMG-20251211-WA0003.jpg | Zusatz — WhatsApp 11. Dez. 2025 Anhang Chat
+
+================================================================================
+  Ende — 29 Bilder. Vollständige Beschreibungen: IMAGE-MANIFEST.txt
+================================================================================

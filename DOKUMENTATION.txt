@@ -1,0 +1,2161 @@
+DOKUMENTATION
+FILE: Vollständige Quell-Dokumentation des Berichts (7 Verstöße, 28 E-Mails, 24 Bilder). Alle Datei- und Bildlabels: FILE-INDEX.txt | images/IMAGE-MANIFEST.txt | images/LABELS.txt | images/00-INDEX-BY-FILENAME.txt
+---
+Verstöße gegen
+Verbraucherschutzgesetze
+Verbraucher: Dolev Tenenboim
+Vertragsgegner / Händler: Made in Market / IMPECCABLE PLACE
+NIPC: 516693468
+Dokumentierte Verstöße: 7
+E-Mail-Beweise: 28
+Bildbeweise: 24
+https://consumer-violations-evidence.streamlit.app/
+Seite 1/116
+Verbraucherschutz-Verstoßbericht
+INHALTSVERZEICHNIS
+TEIL 1: RECHTLICHE VERSTÖSSE
+    1. § 242 BGB
+    2. § 312j BGB
+    3. § 305c BGB
+    4. § 312a Abs. 3 BGB
+    5. § 5 UWG
+    6. EU-Richtlinie 2005/29/EG
+    7. § 433 BGB
+TEIL 2: RECHTLICHE MITTEILUNGEN
+    - Verzugserklärung (20.01.2026)
+    - Ablehnung Rückerstattung (20.01.2026)
+    - Verbindliche Bestätigung (22.01.2026)
+TEIL 3: E-MAIL-KORRESPONDENZ (28 E-Mails)
+TEIL 4: WHATSAPP-KOMMUNIKATION
+TEIL 5: BILDBEWEISE (24 Bilder)
+    - Versandrichtlinie: 13 Bilder
+    - Aufschlag-Beweise: 6 Bilder
+    - Produkt/Lieferung: 5 Bilder
+TEIL 6: FOLGESCHÄDEN — SPORTLICHE KARRIEREBEEINTRÄCHTIGUNG (§§ 280, 281, 286 BGB)
+Seite 2/116
+Verbraucherschutz-Verstoßbericht
+TEIL 1: RECHTLICHE VERSTÖSSE
+Dokumentation aller Verstöße gegen deutsches Verbraucherschutzrecht und EU-Richtlinien.
+ZUSAMMENFASSUNG
+Der Händler Made in Market / IMPECCABLE PLACE (NIPC: 516693468) verlangte einen nachträglichen Aufschlag von
+EUR 150 auf eine bereits vollständig bezahlte Bestellung (EUR 473,85) und verweigerte die Lieferung bis zur Zahlung
+dieses Aufschlags. Zudem belästigt der Händler den Verbraucher finanziell, indem er fortlaufend Geld abbucht und
+Rückerstattungen erst viele Tage später vornimmt - ohne jemals die Zustimmung des Verbrauchers dazu eingeholt zu
+haben. Diese Praktiken verstoßen gegen fundamentale Grundsätze des deutschen und europäischen
+Verbraucherschutzrechts.
+Sachverhalt in Kürze
+Ursprüngliche Vereinbarung: Wöchentliches 70L-Milch-Abonnement mit 10% Rabatt und kostenlosem Versand ab EUR
+99
+Eskalation: Systemseitige Verzögerungen/Stornierungen führten zu konsolidierten Großbestellungen
+Streitgegenstand: Bestellung #16045 über 246L Milch - vollständig bezahlt am 16.01.2026
+Rechtswidriges Verhalten: Nachträgliche Aufschlagsforderung (EUR 150), einseitige Stornierung trotz Widerspruch,
+fortgesetztes Muster von Bestätigungs-/Stornierungszyklen
+Finanzielle Belästigung: Wiederholtes Abbuchen von Beträgen und Rückerstattung erst viele Tage später - ohne jemals
+Zustimmung des Verbrauchers - systematisches Hin-und-Her mit Verbrauchermitteln
+Dokumentierte Verstöße (7)
+Nr.
+Rechtsgrundlage
+1
+§ 242 BGB
+2
+§ 312j BGB
+3
+§ 305c BGB
+4
+§ 312a Abs. 3 BGB
+5
+§ 5 UWG
+6
+RL 2005/29/EG Art. 8
+7
+§ 433 BGB
+Beweislage
+Verstoß
+Widersprüchliches Verhalten - Förderung von Großbestellungen bei gleichzeit...
+Button-Lösung - Gesamtpreis nicht vor Zahlungsabschluss angezeigt
+Überraschende Klausel - Aufschlag in Mikrotext am Richtlinienende versteckt
+Unzulässige Nachzahlung - Zusatzgebühr ohne ausdrückliche Zustimmung
+Irreführende Werbung - "Kostenloser Versand" beworben, versteckte Pflichtau...
+Aggressive Geschäftspraxis - Zurückhalten bezahlter Waren zur Erzwingung vo...
+Mangelhafte Lieferung - Verdorbene Milch, kontaminierte Produkte, beschädig...
+28 E-Mails (vollständige Korrespondenz November 2025 - Januar 2026)
+24 Bildbeweise (Versandrichtlinien, Aufschlagnachweise, Produktmängel)
+WhatsApp-Verlauf (dokumentierte Kommunikation mit Zeitstempeln)
+3 formelle rechtliche Mitteilungen (Verzugserklärung, Ablehnung Rückerstattung, Verbindliche Bestätigung)
+Revolut-Transaktionsbelege (Abbuchungs-/Rückerstattungsmuster dokumentiert)
+Forderungen des Verbrauchers
+Erfüllung der Bestellung ohne Aufschlag (Spezifische Leistung)
+Seite 3/116
+Verbraucherschutz-Verstoßbericht
+Wiederherstellung der ursprünglichen Vertragsbedingungen (10% Rabatt, kostenloser Versand)
+Verzugszinsen gemäß § 288 BGB
+Schadensersatz für vergebliche Aufwendungen gemäß § 284 BGB
+Seite 4/116
+Verbraucherschutz-Verstoßbericht
+VERSTOSS 1/7
+§ 242 BGB
+Verstoß gegen Treu und Glauben (Venire contra factum proprium)
+  Rechtsgrundlage: § 242 BGB
+Sachverhalt und rechtliche Würdigung
+Der Händler kontaktierte den Verbraucher telefonisch und bestand darauf, dass Großbestellungen erforderlich seien,
+um kostenlosen Versand zu erhalten, wobei er ausdrücklich erklärte, dass wöchentliche 70L-Bestellungen keinen
+kostenlosen Versand erhalten würden. Im Vertrauen auf diese Zusicherung tätigte der Verbraucher eine Großbestellung
+über 243L. Anschließend forderte der Händler einen zusätzlichen Aufschlag von EUR150 und hielt die Lieferung bis zur
+Zahlung zurück. Dieses widersprüchliche Verhalten-die Förderung von Großbestellungen bei gleichzeitiger Erhebung
+von Aufschlägen auf solche Bestellungen-stellt einen Verstoß gegen den Grundsatz von Treu und Glauben (§ 242 BGB)
+dar. Zusätzlich hat sich der Händler in einem Muster wiederholter Bestätigungen und anschließender Stornierungen
+derselben Bestellnummern (z.B. #16142, #16144, #16161, #16245) engagiert, was zu übermäßigen und
+widersprüchlichen Mitteilungen führte. Der Händler behält weiterhin Verbrauchermittel ein, wobei Rückerstattungen als
+"bevorstehend" bezeichnet werden (z.B. erwartet am 6. Februar), was ein wiederkehrendes Muster der
+Mitteleinbehaltung demonstriert.
+  BEWEISMITTEL
+  1. [BILD] Posteingang - Bestätigen/Stornieren-Bombardement (Jan. 2026)
+Dokumentation wiederholter Bestätigungen und anschließender Stornierungen identischer Bestellungen (#16142, #16144,
+#16161, #16245), begleitet von exzessiven Abonnement- und Warenkorb-Benachrichtigungen - belegt systematisches Muster
+widersprüchlicher Kommunikation.
+Abb.: inbox_harassment_confirm_cancel.png
+  2. [BILD] Revolut-Transaktionen - konstantes Abbuchungs-/Rückerstattungsmuster (16.-26. Jan. 2026)
+Dokumentation mehrerer Abbuchungs- und Rückerstattungstransaktionen: 16. Jan. Abbuchung -473,85 EUR, 19. Jan.
+Rückerstattung +123,20 EUR, 24. Jan. doppelte Abbuchungen -123,20 EUR ×2, gefolgt von Rückerstattung +473,85 EUR, mit
+drei ausstehenden Rückerstattungen von je 123,20 EUR - belegt systematisches Muster finanzieller Transaktionen, das
+Verbraucherverwirrung erzeugt.
+Seite 5/116
+Verbraucherschutz-Verstoßbericht
+Seite 6/116
+Verbraucherschutz-Verstoßbericht
+Seite 7/116
+Verbraucherschutz-Verstoßbericht
+Abb.: revolut_transactions_charge_refund_1.png
+  3. [BILD] Revolut-Transaktionen - 24. Jan. Abbuchungen und Rückerstattung (Heutige Ansicht)
+24. Jan. Transaktionsfolge: zwei Abbuchungen von -123,20 EUR um 11:02, gefolgt von Rückerstattung +473,85 EUR um 03:40 
+Beweis für systematischen Abbuchungs-/Rückerstattungszyklus.
+Abb.: revolut_transactions_charge_refund_2.png
+  4. [BILD] Revolut-Transaktionen - 25.-28. Jan. Abbuchungs-/Rückerstattungszyklus (1. Feb. 2026)
+Transaktionsfolge: 25. Jan. Abbuchung -123,20 EUR um 11:01; 27. Jan. doppelte Rückerstattungen +123,20 EUR ×2 um 15:31;
+28. Jan. Rückerstattung +123,20 EUR um 14:16 - belegt wiederholtes Abbuchungs- und Rückerstattungsmuster.
+Seite 8/116
+Verbraucherschutz-Verstoßbericht
+Abb.: revolut_transactions_charge_refund_3.png
+  5. [BILD] Revolut-Transaktionen - 24.-25. Jan. Abbuchungen und Rückerstattung
+Transaktionsfolge: 24. Jan. doppelte Abbuchungen -123,20 EUR ×2 um 11:02, Rückerstattung +473,85 EUR um 03:40; 25. Jan.
+Abbuchung -123,20 EUR um 11:01 - Beweis für systematisches Abbuchen und Rückerstatten.
+Seite 9/116
+Verbraucherschutz-Verstoßbericht
+Abb.: revolut_transactions_charge_refund_4.png
+  6. [BILD] Revolut-Transaktionen - bevorstehende Rückerstattung und gestrige Abbuchung (1. Feb. 2026)
+Beweis für Mitteleinbehaltung: Rückerstattung von +123,20 EUR als "bevorstehend" mit erwartetem Datum 6. Februar 
+Verbrauchermittel werden vom Händler einbehalten; kürzliche Abbuchung -123,20 EUR um 11:02; 28. Jan. Rückerstattung
++123,20 EUR - belegt wiederkehrendes Muster der Mitteleinbehaltung.
+Seite 10/116
+Verbraucherschutz-Verstoßbericht
+Abb.: revolut_transactions_charge_refund_5.png
+  7. [ANRUF] Einzelner Anrufversuch ohne schriftliche Antwort vor Fristablauf
+Unbeantworteter Anruf - keine Mailbox, keine Nachverfolgung.
+  8. [DOKUMENT] Teil 1.1 - Nötigung zu Großbestellungen
+Zeilen 180-182
+  9. [DOKUMENT] Verzugserklärung - vollständiger Auszug
+Vollständiger extrahierter Text der E-Mail BESTELLUNG #16045 - 246 LITER - VERZUGSERKLÄRUNG (20. Jan. 2026),
+einschließlich Anhang A (vorherige WhatsApp-Kommunikation).
+  10. [DOKUMENT] Verbindliche Bestätigung - wiederhergestelltes Abonnement
+Vollständiger extrahierter Text der E-Mail Verbindliche Bestätigung (22. Jan. 2026); Artikel V Annahme durch Leistung oder
+schriftliche Antwort.
+Seite 11/116
+Verbraucherschutz-Verstoßbericht
+VERSTOSS 2/7
+§ 312j BGB
+Verstoß gegen die Button-Lösung (Preisangabepflicht)
+  Rechtsgrundlage: § 312j BGB
+Sachverhalt und rechtliche Würdigung
+§ 312j BGB schreibt vor, dass der Gesamtpreis einschließlich aller Versand- und Lieferkosten vor der
+Zahlungsautorisierung deutlich auf dem finalen Bestellbutton angezeigt werden muss. Die Versandrichtlinie des
+Händlers erklärt ausdrücklich, dass zusätzliche Gebühren nach der Bestellaufgabe offengelegt werden, was einen
+direkten Verstoß gegen diese Anforderung darstellt. Zunächst war die Aufschlagsklausel in Punkt 12 am Ende der
+Richtlinie in minimaler Schriftgröße positioniert. Nach Erhalt der formellen Verzugserklärung des Verbrauchers
+(Verzugserklärung mit Forderung auf Erfüllung) verlegte der Händler die Klausel an eine prominentere Position in der
+Richtlinie. Etwa zwei Wochen nach der letzten schriftlichen Mitteilung des Verbrauchers (Verbindliche Bestätigung, 22.
+Januar 2026) verschob der Händler Punkt 12 wieder an das Ende der Versandrichtlinie bei
+madeinmarket.eu/policies/shipping-policy-die frühere Änderung war vorübergehend und die Praxis der Platzierung der
+Klausel in minimaler Prominenz wurde wieder aufgenommen. Diese Überarbeitung (und ihre Rückgängigmachung)
+behebt den Verstoß nicht: Der Gesamtpreis fehlt weiterhin auf dem Bestellbutton, und die Richtlinie erklärt weiterhin,
+dass zusätzliche Kosten "nach Bestellaufgabe mitgeteilt" werden. Nachzahlungspflichtige Aufschläge bleiben
+unabhängig von der Platzierung der Klausel rechtlich nichtig.
+  BEWEISMITTEL
+  1. [BILD] AGB - versteckte Aufschlagsklausel
+Dokumentation der Versandrichtlinie, die ausdrücklich angibt, dass zusätzliche Gebühren nach Bestellaufgabe offengelegt
+werden.
+Abb.: WhatsApp Image 2026-01-20 at 14.16.30 (1).jpeg
+  2. [BILD] Versandrichtlinie - VOR: Vollständige Seite (Punkt 12 in Mikrotext am Ende)
+Dokumentation des ursprünglichen Richtlinienstands: Versandrichtlinie mit Aufschlagsklausel am Ende in minimaler Schriftgröße 
+Versandkostenfrei-Stufen prominent angezeigt, Schwer-/Sperrgut-Aufschlagsklausel in minimalem Text darunter.
+Seite 12/116
+Verbraucherschutz-Verstoßbericht
+Abb.: shipping_policy_pre_full_page.png
+  3. [BILD] Versandrichtlinie - NACH: Klausel nach oben (weiterhin "nach Bestellaufgabe")
+Dokumentation der überarbeiteten Richtlinie nach Erhalt der Verzugserklärung des Verbrauchers - Klausel an prominentere Stelle
+verschoben; der Verstoß besteht fort, da der Gesamtpreis weiterhin nicht auf dem Bestellbutton steht und Nachzahlungspflichten
+rechtlich nichtig bleiben.
+Abb.: WhatsApp Image 2026-01-20 at 15.21.08 (1).jpeg
+  4. [BILD] Versandrichtlinie - Punkt 12 wieder nach unten (Feb. 2026)
+Etwa zwei Wochen nach der letzten schriftlichen Mitteilung des Verbrauchers (Verbindliche Bestätigung, 22. Jan. 2026) verlegte
+der Händler die Aufschlagsklausel (Punkt 12) wieder an das Ende von madeinmarket.eu/policies/shipping-policy - die frühere
+Änderung war vorübergehend; Klausel wieder in minimaler Prominenz.
+Seite 13/116
+Verbraucherschutz-Verstoßbericht
+Abb.: shipping_policy_item12_back_down_feb2026.png
+  5. [BILD] Aufschlagsnachweis - Bestellung #16045 (Gesamtpreis nicht auf dem Button)
+Nach Zahlung auferlegter Aufschlag für Bestellung #16045 - belegt, dass der Gesamtpreis einschließlich Versand vor der Zahlung
+nicht auf dem Bestellbutton angezeigt wurde (§ 312j BGB).
+Abb.: surcharge proof.PNG
+  6. [BILD] Aufschlagsnachweis - kleinere/ältere Bestellung (gleiches Muster)
+Aufschlag bei früherer Bestellung - gleiches Muster: Gesamtpreis nicht auf dem Button angegeben, Gebühr nach Bestellaufgabe
+verlangt.
+Seite 14/116
+Verbraucherschutz-Verstoßbericht
+Abb.: surcharge proof smaller order older.PNG
+  7. [BILD] Bestelldetails - Aufschlag nach Zahlung (16. Jan.)
+Bestellung über 99 EUR mit nachträglich verlangter zusätzlicher Versandgebühr - Beleg, dass der Endpreis nicht auf dem
+Bestellbutton stand.
+Abb.: WhatsApp Image 2026-01-16 at 00.43.01 (1).jpeg
+  8. [BILD] Bestellaufstellung - Restbetrag nach Zahlung (16. Jan.)
+Preisaufstellung mit Aufschlag und Restbetrag nach Zahlung von 473,85 EUR - Gesamtpreis vor dem Klick nicht auf dem Button
+sichtbar.
+Abb.: WhatsApp Image 2026-01-16 at 00.43.39.jpeg
+  9. [DOKUMENT] IV.3 - Unzulässige Button-Lösung
+Zeilen 62-68
+Seite 15/116
+Verbraucherschutz-Verstoßbericht
+VERSTOSS 3/7
+§ 305c BGB
+Überraschende Klausel (§ 305c BGB)
+  Rechtsgrundlage: § 305c BGB
+Sachverhalt und rechtliche Würdigung
+Die Aufschlagsklausel war zunächst in minimaler Schriftgröße am Ende der Richtlinie (Punkt 12) positioniert, wodurch
+sie der angemessenen Überprüfung durch den Verbraucher effektiv entzogen wurde. Nach Erhalt der formellen
+Verzugserklärung des Verbrauchers (Verzugserklärung mit Forderung auf Erfüllung) verlegte der Händler die Klausel an
+eine sichtbarere Position. Etwa zwei Wochen nach der letzten schriftlichen Mitteilung des Verbrauchers (Verbindliche
+Bestätigung, 22. Januar 2026) verschob der Händler Punkt 12 wieder an das Ende der Versandrichtlinie-die frühere
+Änderung war vorübergehend und die Praxis der Platzierung der Klausel in minimaler Prominenz wurde wieder
+aufgenommen. Die überarbeitete Richtlinie (und ihre Rückgängigmachung) widerspricht weiterhin der beim Checkout
+angezeigten Darstellung "Kostenloser Versand >EUR99", und nachzahlungspflichtige Aufschläge bleiben rechtlich
+nichtig. Die ergänzende Klausel war für Verbraucher zum Zeitpunkt der Vertragsbildung nicht angemessen
+vorhersehbar und stellt einen Verstoß gegen § 305c BGB dar. Gemäß § 305c BGB werden Bestimmungen in
+Allgemeinen Geschäftsbedingungen nicht Vertragsbestandteil, wenn sie so ungewöhnlich sind, dass der
+Vertragspartner des Verwenders mit ihnen nicht zu rechnen braucht.
+  BEWEISMITTEL
+  1. [BILD] VOR: Versandrichtlinie - Vollständige Seite (Punkt 12 in Mikrotext am Ende)
+VOR-Screenshot: Aufschlagsklausel am Ende versteckt; Versandkostenfrei-Stufen darüber, Schwer-/Sperrgut-Klausel in Mikrotext- überraschende Klausel i. S. d. § 305c BGB.
+Abb.: shipping_policy_pre_full_page.png
+  2. [BILD] NACH: Klausel nach oben (weiterhin unerwartet, nach Zahlung)
+Punkt 12 - NACH erst nach Verzugserklärung des Verbrauchers sichtbarer; weder VOR noch NACH rechtfertigen
+Nachzahlungspflichten.
+Seite 16/116
+Verbraucherschutz-Verstoßbericht
+Abb.: WhatsApp Image 2026-01-20 at 15.21.08 (1).jpeg
+  3. [BILD] Versandrichtlinie - Punkt 12 wieder nach unten (Feb. 2026)
+Etwa zwei Wochen nach der letzten schriftlichen Mitteilung des Verbrauchers (Verbindliche Bestätigung, 22. Jan. 2026) verlegte
+der Händler Punkt 12 wieder an das Ende der Versandrichtlinie - die frühere Änderung war vorübergehend; Klausel wieder in
+minimaler Prominenz (§ 305c BGB überraschende Klausel).
+Abb.: shipping_policy_item12_back_down_feb2026.png
+  4. [DOKUMENT] IV.4 - Ungültige überraschende Klausel
+Zeilen 70-77
+Seite 17/116
+Verbraucherschutz-Verstoßbericht
+VERSTOSS 4/7
+§ 312a Abs. 3 BGB
+Unzulässige Nachzahlungspflichten
+  Rechtsgrundlage: § 312a Abs. 3 BGB
+Sachverhalt und rechtliche Würdigung
+Der Händler forderte einen zusätzlichen Aufschlag von über EUR150, nachdem der Verbraucher bereits eine Zahlung
+von EUR473,85 geleistet hatte. Solche Nachzahlungen erfordern gemäß § 312a Abs. 3 BGB eine ausdrückliche
+vorherige Zustimmung. Eine solche Zustimmung wurde nicht eingeholt. Diese Aufschlagsforderung ist nach deutschem
+und portugiesischem Verbraucherschutzrecht rechtlich nichtig. § 312a Abs. 3 BGB bestimmt: "Eine Vereinbarung, die
+auf eine über das vereinbarte Entgelt für die Hauptleistung hinausgehende Zahlung des Verbrauchers gerichtet ist, kann
+ein Unternehmer mit einem Verbraucher nur ausdrücklich treffen." Die dokumentarischen Beweise umfassen
+Bestellbestätigungen und Zahlungsnachweise, die belegen, dass der Aufschlag nach Abschluss der Zahlung erhoben
+wurde.
+  BEWEISMITTEL
+  1. [PDF] Bestellung #16045 - Ersteinzahlung 473,85 EUR
+Ursprüngliche Bestellbestätigung.
+  2. [BILD] Mitteilung über Aufschlag nach Zahlung (16. Jan., 00:40)
+Dokumentation der Nachzahlungsforderung: zusätzlicher Aufschlag von 150 EUR nach Abschluss der Zahlung von 473,85 EUR.
+Abb.: WhatsApp Image 2026-01-16 at 00.40.52.jpeg
+  3. [BILD] Zahlungsbestätigung - Revolut 473,85 EUR (16. Jan., 00:41)
+Nachweis der vollen Zahlung am 16. Jan. vor der Aufschlagsforderung.
+Seite 18/116
+Verbraucherschutz-Verstoßbericht
+Abb.: WhatsApp Image 2026-01-16 at 00.41.58.jpeg
+  4. [BILD] Bestelldetails - Aufschlag angewendet (16. Jan., 00:43)
+Bestellung über 99 EUR mit nachträglich verlangter zusätzlicher Versandgebühr.
+Abb.: WhatsApp Image 2026-01-16 at 00.43.01 (1).jpeg
+  5. [BILD] Bestellaufstellung - Restbetrag nach Zahlung (16. Jan., 00:43)
+Detaillierte Preisaufstellung mit Aufschlag und nach Abschluss der Zahlung von 473,85 EUR verlangtem Restbetrag.
+Abb.: WhatsApp Image 2026-01-16 at 00.43.39.jpeg
+  6. [BILD] Aufschlagsnachweis - Bestellung #16045 (Hauptbestellung)
+Dokumentation des nach Zahlung auferlegten Aufschlags für Bestellung #16045.
+Seite 19/116
+Verbraucherschutz-Verstoßbericht
+Abb.: surcharge proof.PNG
+  7. [BILD] Aufschlagsnachweis - kleinere/ältere Bestellung
+Screenshot des Aufschlags bei früherer/kleinerer Bestellung - gleiches Nachzahlungsmuster.
+Abb.: surcharge proof smaller order older.PNG
+  8. [DOKUMENT] IV.5 - Unzulässige Nachzahlungsaufschläge
+Zeilen 79-81
+Seite 20/116
+Verbraucherschutz-Verstoßbericht
+VERSTOSS 5/7
+§ 5 UWG
+Irreführende Werbung und Drip Pricing (§ 5 UWG)
+  Rechtsgrundlage: § 5 UWG
+Sachverhalt und rechtliche Würdigung
+Der Händler bewirbt "Kostenloser Versand" für Bestellungen über EUR99, während er obligatorische Aufschläge in
+minimal sichtbarem Text in den Geschäftsbedingungen verbirgt. Diese Praxis stellt irreführende Werbung (Drip Pricing)
+und eine unlautere Geschäftspraxis gemäß § 5 des Gesetzes gegen den unlauteren Wettbewerb (UWG) dar, da
+wesentliche Informationen über die Gesamtkosten den Verbrauchern zum Zeitpunkt der Entscheidungsfindung
+vorenthalten werden. § 5 UWG verbietet irreführende geschäftliche Handlungen, insbesondere solche, die dem
+Verbraucher wesentliche Informationen vorenthalten oder auf unklare, unverständliche oder mehrdeutige Weise
+bereitstellen, wenn dies geeignet ist, den Verbraucher zu einer geschäftlichen Entscheidung zu veranlassen, die er
+andernfalls nicht getroffen hätte.
+  BEWEISMITTEL
+  1. [BILD] Werbung "Kostenloser Versand"
+Dokumentation der vom Händler beworbenen Darstellung "Kostenloser Versand ab 99 EUR".
+Abb.: WhatsApp Image 2026-01-20 at 14.16.30 (1).jpeg
+  2. [BILD] Bestellung über 99 EUR mit Aufschlag
+Bestellung über 479,70 EUR mit zusätzlicher Versandgebühr belastet.
+Seite 21/116
+Verbraucherschutz-Verstoßbericht
+Abb.: WhatsApp Image 2026-01-16 at 00.43.01 (1).jpeg
+  3. [BILD] Aufschlagsnachweis - "Kostenloser Versand" vs. erhobener Aufschlag
+Dokumentarischer Beweis der Aufschlagserhebung trotz Überschreitung der beworbenen Schwelle - stützt den Vorwurf
+irreführender Werbung.
+Abb.: surcharge proof.PNG
+  4. [BILD] Aufschlagsnachweis - kleinere Bestellung (früherer Fall)
+Frühere Bestellung mit gleichem Muster: Aufschlag trotz Schwelle/Ankündigungen.
+Abb.: surcharge proof smaller order older.PNG
+  5. [DOKUMENT] IV.6 - Drip Pricing und Lockvogelwerbung
+Zeilen 83-87
+Seite 22/116
+Verbraucherschutz-Verstoßbericht
+VERSTOSS 6/7
+EU-Richtlinie 2005/29/EG
+Aggressive Geschäftspraktik (Art. 8 der Richtlinie 2005/29/EG)
+  Rechtsgrundlage: EU-Richtlinie 2005/29/EG
+Sachverhalt und rechtliche Würdigung
+Das Zurückhalten vollständig bezahlter Waren zur Forderung zusätzlicher Zahlung stellt eine "aggressive
+Geschäftspraxis" gemäß Artikel 8 der EU-Richtlinie 2005/29/EG über unlautere Geschäftspraktiken dar. Ein solches
+Verhalten beeinträchtigt erheblich die Wahlfreiheit des Verbrauchers durch Nötigung. Zusätzlich hat sich der Händler in
+einem anhaltenden Muster wiederholter Bestätigungen und anschließender Stornierungen identischer Bestellungen
+(einschließlich #16142, #16144, #16161, #16245) innerhalb kurzer Zeiträume engagiert, begleitet von übermäßigen
+Abonnement-Erinnerungen, Warenkorb-Benachrichtigungen und Zahlungsausfall-Warnungen. Diese systematische Flut
+widersprüchlicher Mitteilungen erzeugt unzulässigen Druck auf den Verbraucher. Darüber hinaus behält der Händler
+weiterhin Verbrauchermittel ein, wobei Rückerstattungen als "bevorstehend" bezeichnet werden (z.B. erwartet am 6.
+Februar), was ein wiederkehrendes Muster der Mitteleinbehaltung demonstriert, das die aggressive Geschäftspraxis
+weiter verschärft.
+  BEWEISMITTEL
+  1. [BILD] Posteingang - wiederholte Bestätigung/Stornierung (Jan. 2026)
+Dokumentation wiederholter Bestätigungen und anschließender Stornierungen identischer Bestellungen (#16245, #16161,
+#16144, #16142), begleitet von exzessiven Abonnement- und Warenkorb-Benachrichtigungen - belegt systematisches Muster
+widersprüchlicher Kommunikation.
+Abb.: inbox_harassment_confirm_cancel.png
+  2. [BILD] Revolut-Transaktionen - aggressive Abbuchungen/Rückerstattungen (16.-26. Jan. 2026)
+Muster aggressiver Geschäftspraxis: 16. Jan. -473,85 EUR, dann mehrere Abbuchungen und Rückerstattungen (19. Jan., 24.
+Jan. -123,20 EUR ×2, +473,85 EUR), bevorstehende Rückerstattungen 123,20 EUR ×3 - Zurückbehaltung der Ware durch
+ständigen Abbuchungs-/Rückerstattungszyklus; erzeugt Nötigung und Verwirrung.
+Seite 23/116
+Verbraucherschutz-Verstoßbericht
+Seite 24/116
+Verbraucherschutz-Verstoßbericht
+Seite 25/116
+Verbraucherschutz-Verstoßbericht
+Abb.: revolut_transactions_charge_refund_1.png
+  3. [BILD] Revolut-Transaktionen - 24. Jan. Abbuchungs-/Rückerstattungszyklus
+24. Jan. Transaktionsfolge: doppelte Abbuchungen -123,20 EUR ×2 um 11:02, gefolgt von Rückerstattung +473,85 EUR um
+03:40 - Beweis für nötigendes Abbuchungs-/Rückerstattungsmuster.
+Abb.: revolut_transactions_charge_refund_2.png
+  4. [BILD] Revolut-Transaktionen - 25.-28. Jan. Rückerstattungen nach Abbuchung (1. Feb. 2026)
+Transaktionsfolge: 25. Jan. Abbuchung -123,20 EUR; 27. Jan. doppelte Rückerstattungen +123,20 EUR ×2; 28. Jan.
+Rückerstattung +123,20 EUR - belegt nötigendes Abbuchungs- und Rückerstattungsmuster.
+Seite 26/116
+Verbraucherschutz-Verstoßbericht
+Abb.: revolut_transactions_charge_refund_3.png
+  5. [BILD] Revolut-Transaktionen - 24.-25. Jan. Abbuchungen und 473,85 EUR Rückerstattung
+24. Jan. -123,20 EUR ×2 um 11:02, +473,85 EUR Rückerstattung um 03:40; 25. Jan. -123,20 EUR um 11:01 - ständiges
+Abbuchen und Rückerstatten.
+Seite 27/116
+Verbraucherschutz-Verstoßbericht
+Abb.: revolut_transactions_charge_refund_4.png
+  6. [BILD] Revolut-Transaktionen - Einbehalt von Mitteln (1. Feb. 2026)
+Beweis für Mitteleinbehaltung als aggressive Praxis: Rückerstattung von +123,20 EUR als "bevorstehend" mit erwartetem Datum
+6. Februar - Verbrauchermittel vom Händler einbehalten; kürzliche Abbuchung -123,20 EUR um 11:02; 28. Jan. Rückerstattung
++123,20 EUR - belegt wiederkehrendes Muster der Mitteleinbehaltung.
+Seite 28/116
+Verbraucherschutz-Verstoßbericht
+Abb.: revolut_transactions_charge_refund_5.png
+  7. [PDF] Ablehnung der Rückerstattung - Lieferforderung
+Formelle rechtliche Mitteilung zur Ablehnung der einseitigen Stornierung durch den Händler und Forderung von Erfüllung.
+  8. [DOKUMENT] Ablehnung der einseitigen Rückerstattung - vollständiger Auszug
+Vollständiger extrahierter Text der E-Mail BESTELLUNG #16045 ABLEHNUNG DER EINSEITIGEN RÜCKERSTATTUNG 
+HINWEIS AUF AUFSICHTSMASSNAHMEN (20. Jan. 2026); §§ 280, 281, 286 BGB; 12h Abhilfe; Aufsichtsmeldungen.
+  9. [DOKUMENT] IV.7 - Aggressive Geschäftspraxis
+Zeilen 89-93
+Seite 29/116
+Verbraucherschutz-Verstoßbericht
+VERSTOSS 7/7
+§ 433 BGB
+Wesentliche Vertragsverletzung (Mangelhafte Lieferung)
+  Rechtsgrundlage: § 433 BGB
+Sachverhalt und rechtliche Würdigung
+Ein Teil der gelieferten Waren entsprach nicht den handelsüblichen Qualitätsstandards, einschließlich: verdorbener
+Milchprodukte, Artikel, die mit nicht identifizierten schwarzen Klebstoffen kontaminiert waren, und etwa fünf Pakete mit
+durchstochener oder beschädigter Verpackung. Obwohl diese mangelhaften Artikel eine Minderheit der Gesamtlieferung
+darstellen, stellen sie dennoch wesentliche Vertragsverletzungen gemäß § 433 BGB dar (Verpflichtung zur Lieferung
+von Waren handelsüblicher Qualität). § 433 Abs. 1 Satz 2 BGB bestimmt, dass die Sache frei von Sach- und
+Rechtsmängeln sein muss. Der Verkäufer hat seine Pflicht zur Lieferung mangelfreier Waren verletzt. Der Verbraucher
+behält sich das Recht vor, Rechtsbehelfe für diese Verletzungen geltend zu machen, vorbehaltlich der Erfüllung der
+vereinbarten Abonnementbedingungen und Lieferverpflichtungen durch den Händler.
+  BEWEISMITTEL
+  1. [BILD] Beweis verdorbene Milch (25. Dez. 2025)
+Fotodokumentation mangelhaften Produkts (verdorbene Milch) - repräsentativ für Qualitätsmängel bei einem Teil der Lieferung.
+Seite 30/116
+Verbraucherschutz-Verstoßbericht
+Abb.: IMG-20251225-WA0001.jpg
+  2. [BILD] Kontaminiertes Produkt (25. Dez. 2025)
+Einer der betroffenen Artikel - sichtbare Kontamination (Teil der Lieferung).
+Seite 31/116
+Verbraucherschutz-Verstoßbericht
+Abb.: IMG-20251225-WA0003.jpg
+  3. [BILD] Ungenießbares Produkt (25. Dez. 2025)
+Fotodokumentation von Produktqualitätsbedenken - Verbraucheranfrage an den Händler "Ist das trinkbar?" - repräsentativ für
+Mängel bei einem Teil der Lieferung.
+Seite 32/116
+Verbraucherschutz-Verstoßbericht
+Abb.: IMG-20251225-WA0005.jpg
+  4. [BILD] Weiteres mangelhaftes Produkt (25. Dez. 2025)
+Einer der betroffenen Artikel - Produktmängel (Teil der Lieferung).
+Seite 33/116
+Verbraucherschutz-Verstoßbericht
+Abb.: IMG-20251225-WA0007.jpg
+  5. [BILD] Beschädigte/durchstochene Pakete (19. Dez. 2025)
+Fotodokumentation beschädigter Verpackung - etwa fünf Pakete mit Durchstichen oder beeinträchtigter Integrität.
+Seite 34/116
+Verbraucherschutz-Verstoßbericht
+Abb.: IMG-20251219-WA0010.jpg
+  6. [CHAT] Meldung verdorbener Milch an den Verkäufer
+WhatsApp-Chat mit Made in Market.
+  7. [DOKUMENT] III - Unerledigte wesentliche Vertragsverletzungen
+Zeilen 184
+Seite 35/116
+Verbraucherschutz-Verstoßbericht
+TEIL 2: RECHTLICHE MITTEILUNGEN
+Vollständiger Text der formellen rechtlichen Kommunikationen.
+  DOKUMENT 1/3: VERZUGSERKLÄRUNG
+  Datum: 20. Januar 2026
+  Quelle: data/eml_extract_default_notice_2026_01_20.md
+  EML Extract: BESTELLUNG #16045 - 246 LITERS - VERZUGSERKLÄRUNG (VERZUG)
+Quelle: Gmail / email exchange with @madeinmarket.eu  
+Betreff: BESTELLUNG #16045 - 246 LITERS - VERZUGSERKLÄRUNG (VERZUG) Payment Reference: EUR473.85 via Revolut
+Instant Settlement (16 January 2026)  
+Von: Dolev Tenenboim <dolev.tenenboim@gmail.com>  
+An: Made in Market, Support Made in Market, info@portugal-brasil.com  
+Datum: Tue, Jan 20, 3:26 PM (20 January 2026)  
+Related EML (if saved): `BESTELLUNG #16045 - 246 LITERS - VERZUGSERKLÄRUNG (VERZUG) ... - 2026-01-20 1526.eml`--
+E-Mail-Text (extrahiert)
+I. FORMAL VERZUGSERKLÄRUNG
+The final deadline set for performance-Monday, 19 January 2026 at 18:00 (CET)-has expired without delivery of goods or written
+confirmation from your side.
+You are hereby formally declared to be in default (Verzug) pursuant to §§ 280, 286 of the German Civil Code (Bürgerliches
+Gesetzbuch - BGB).
+I note for the record that you received my detailed communication via WhatsApp on 17 January 2026 at 15:44. You failed to respond
+in writing.
+   You attempted a single telephone call on Monday, 19 January 2026 at 13:23.
+   You left no voicemail.
+   You sent no text message.
+   You provided zero written response.
+You had approximately five (5) hours between that unanswered call and the 18:00 deadline to confirm your compliance via email,
+WhatsApp, or any other written medium. You chose silence. A single unanswered telephone call, absent any follow-up, does not
+constitute performance of the contract, nor does it constitute a valid response to the serious legal allegations set forth herein.
+???????????????????????????????????????????????????????????????????????????????
+II. REJECTION OF RESCISSION - DEMAND FOR SPECIFIC PERFORMANCE
+I hereby explicitly reject any cancellation, withdrawal, or refund.
+I have paid for the goods in full. I demand immediate delivery of the fully paid order without any surcharge (Erfüllung / Specific
+Performance).
+Seite 36/116
+Verbraucherschutz-Verstoßbericht
+This order consists of essential food products which constitute a strict necessity for my personal requirements. Your continued
+non-performance and deliberate silence have already caused foreseeable nutritional disruption.
+I expressly reserve all claims for consequential material damages (Verzugsschaden) arising from your delay pursuant to § 280 Abs. 1,
+2 BGB in conjunction with § 286 BGB.
+???????????????????????????????????????????????????????????????????????????????
+III. UNCONTESTED FACTS
+My detailed communication sent on 17 January 2026 (15:44) outlines the factual and legal basis of this dispute. As you have failed to
+contest these points in writing, they are deemed admitted pursuant to standard evidentiary procedure.
+The full text of that communication is appended below as ANNEX A for the formal record.
+???????????????????????????????????????????????????????????????????????????????
+IV. LEGAL VIOLATIONS
+You are in violation of your own written policies and multiple provisions of EU and German law:
+1.    BAD FAITH INDUCEMENT - § 242 BGB (Treu und Glauben)
+      You induced me to switch from weekly 70L orders to bulk orders to solve
+      your logistics problems, then punished me by removing my 10% discount.
+      This contradictory behavior ("Venire contra factum proprium") is a
+      fundamental violation of the Good Faith principle under German law.
+2.    CONCLUDED CONTRACT - IMMEDIATE PAYMENT VIA REVOLUT
+      I paid via Revolut Instant Settlement on 16 January 2026. Under German
+      case law, demanding and accepting immediate payment concludes the contract
+      instantly. You have no legal right to unilaterally alter the price or
+      terms post-payment.
+3.    ILLEGAL "BUTTON SOLUTION" VIOLATION - § 312j BGB
+      German law mandates that the TOTAL price (including all shipping and
+      additional costs) must be clearly visible on the final order button before
+      the consumer clicks to confirm payment. Your own policy text admits that
+      you inform customers about extra fees after placing the order. This is an
+      explicit confession to violating this mandatory statutory requirement.
+      Such clauses are legally void.
+4.    VOID "SURPRISING CLAUSE" - § 305c BGB (Überraschende Klauseln)
+      Your surcharge clause is buried in micro-text at the very bottom of
+      your shipping policy (Item 12). Under § 305c BGB, any term in general
+      terms and conditions that is so unusual that the consumer could not
+      reasonably expect it is considered a "Surprising Clause" and is legally
+      invalid and void. You cannot retroactively apply hidden clauses that
+      contradict the "Free Shipping for orders over EUR99" clearly advertised
+      at checkout.
+5.    ILLEGAL POST-CHECKOUT SURCHARGES - § 312a Abs. 3 BGB / DL 24/2008
+      Demanding EUR150+ after I paid EUR473.85 requires my express consent.
+      I did not consent. This surcharge demand is legally void.
+Seite 37/116
+Verbraucherschutz-Verstoßbericht
+6.    DRIP PRICING & BAIT ADVERTISING - § 5 UWG / EU Omnibus Directive
+      Advertising "Free Shipping" for orders exceeding EUR99 while concealing
+      mandatory surcharges in the fine print constitutes misleading advertising
+      and an Unfair Commercial Practice under the German Act Against Unfair
+      Competition and the EU Omnibus Directive (EU) 2019/2161.
+7.    AGGRESSIVE COMMERCIAL PRACTICE - EU Directive 2005/29/EC
+      Withholding fully paid goods in order to demand an additional surcharge
+      is classified as an "Aggressive Commercial Practice" under Article 8
+      of the EU Unfair Commercial Practices Directive. Such conduct significantly
+      impairs the consumer's freedom of choice through coercion.
+???????????????????????????????????????????????????????????????????????????????
+V. EXPANDED LIABILITY & DEMANDS
+Because you are now in default (Verzug), my claims against you have expanded. I hereby demand:
+1.    IMMEDIATE DELIVERY (SPECIFIC PERFORMANCE)
+      Release Bestellung #16045 immediately without surcharge.
+2.    WAIVE THE SHIPPING SURCHARGE
+      The EUR145-150 shipping fee demand is legally void. Remove this charge
+      and release the order for shipment immediately.
+3.    CORRECT THE PRICING DISCREPANCY
+      The 246L order (Subtotal EUR479.70) reduces to EUR431.73 with my 10%
+      discount. The erroneous "Payment Due" balance of EUR150.85 must be
+      waived immediately.
+4.    PROCESS THE OVERPAYMENT
+      The difference between my payment (EUR473.85) and the correct discounted
+      total (EUR431.73) results in a surplus of EUR42.12. This amount must be
+      credited back to my account or refunded immediately.
+5.    DEFAULT INTEREST - § 288 BGB
+      I claim statutory default interest (5 percentage points above base rate)
+      on the withheld funds, calculated from 19 January 2026 until the date
+      of delivery.
+6.    COMPENSATION FOR FUTILE EXPENSES - § 284 BGB
+      I have incurred wasted costs in time and labor preparing my storage
+      facility and clearing my schedule for a delivery you failed to make.
+      I reserve the right to invoice you for these costs if delivery is not
+      bestätigt within 24 hours.
+7.    RESTORATION OF ACCOUNT STATUS
+      I demand written confirmation that my 10% Recurring Discount and
+      Free Shipping status are permanently restored for all future orders,
+      correcting your bad faith manipulation of my account terms.
+???????????????????????????????????????????????????????????????????????????????
+VI. ESCALATION NOTICE
+Seite 38/116
+Verbraucherschutz-Verstoßbericht
+The deadline of Monday, 19 January 2026 at 18:00 has expired.
+I am now proceeding with filing formal complaints for Unfair Commercial Practices and Breach of Contract with the following
+authorities and institutions:
+   Verbraucherzentrale (German Consumer Protection Agency)
+   ASAE (Autoridade de Segurança Alimentar e Económica - Portugal)
+   Livro de Reclamações (Portuguese Official Complaints Register)
+   EU Online Dispute Resolution (ODR) Platform
+   Revolut - Merchant Misconduct Report
+I reserve the right to pursue all available legal remedies, including but not limited to claims for specific performance, damages for
+delay (Verzugsschaden), and compensation for any consequential losses arising from your breach.
+???????????????????????????????????????????????????????????????????????????????
+VII. FINAL NOTICE
+Any further communication regarding this matter must be in writing.
+Confirm immediate delivery of Bestellung #16045 to avoid further complications and escalation.
+???????????????????????????????????????????????????????????????????????????????
+Mit freundlichen Grüßen submitted,
+_________________________________  
+Dolev Tenenboim  
+Frankfurt am Main, Germany  
+20 January 2026--
+ANNEX A - Record of prior communication (WhatsApp: 17 January 2026, 15:44)
+I see that my previous communications are being ignored.
+To avoid any misunderstanding: I explicitly reject any cancellation or refund. I paid for the goods, and I demand their delivery (Specific
+Performance). This specific order is a strict necessity for my requirements and cannot be substituted.
+PART 1: ACCOUNT HISTORY & YOUR CONDUCT
+1. Coercion to Bulk Orders: My purchase history shows I maintained weekly 70L recurring orders with a 10% discount and free
+shipping. Your system repeatedly delayed/cancelled these orders, which you then consolidated into a single 180L shipment
+pre-Christmas. This proves your logistics team has handled large orders under my original terms before. The transition to this 246L
+order was prompted by your delivery inconsistencies, not a change in my needs.
+2. Sneaky Discount Removal: You coerced me into accumulating this bulk order to solve your shipping logistics, a sneaky tactic
+effectively designed to strip my 10% recurring discount. I was willing to overlook this loss just to secure my supply. To now demand
+further surcharges on top of that is a spit in the face of a cooperative customer.
+3. Unresolved Material Breaches: I have acted with extreme patience despite your prior performance failures. Cartons with rotten milk,
+and items contaminated with black sticky substances constitute material breaches of contract under § 433 BGB.
+4. Logistical Necessity: I carefully calculated my available storage space, and 246 Liters is exactly the maximum capacity I have. This
+Seite 39/116
+Verbraucherschutz-Verstoßbericht
+is not an arbitrary number; it is a logistical necessity. I have already cleared my schedule and prepared my intake area specifically for
+this bulk delivery.
+PART 2: LEGAL VIOLATIONS
+You are currently in violation of your own written policies and multiple EU/German statutes:
+1. Bad Faith Inducement (Coercion) - § 242 BGB: You induced me to switch from weekly 70L orders to bulk orders to solve your
+logistics, then punished me by removing my 10% discount. This contradictory behavior ("Venire contra factum proprium") is a
+fundamental violation of Good Faith under German law.
+2. Concluded Contract - Revolut: I paid via Revolut Instant Settlement on January 16th. Under German case law, demanding and
+accepting immediate payment concludes the contract instantly. You have no legal right to unilaterally alter the price post-payment.
+3. Illegal "Button Solution" Violation - § 312j BGB: German law mandates that the TOTAL price (including all shipping) must be clearly
+visible on the final "Buy" button before payment. Your own policy text states you will inform customers about extra fees after placing
+the order. This is an explicit confession to violating this mandatory law. Such clauses are legally void.
+4. Void "Surprising Clause" - § 305c BGB: Your surcharge clause is buried in micro-text at the very bottom of your shipping policy
+(Item 12). Any term in general terms and conditions that is unusual and that the customer could not reasonably expect is considered a
+"Surprising Clause" and is legally invalid and void. You cannot retroactively apply hidden clauses that contradict the "Free Shipping
+>EUR99" clearly advertised at checkout.
+5. Illegal Post-Checkout Surcharges - § 312a Abs. 3 BGB / DL 24/2008: Demanding EUR150+ after I paid EUR473.85 requires my
+express consent. I did not consent. This surcharge is legally void.
+6. Drip Pricing & Bait Advertising - § 5 UWG / EU Omnibus Directive: Advertising "Free Shipping" for orders >EUR99 while hiding
+mandatory surcharges in the fine print constitutes misleading advertising and an Unfair Commercial Practice.
+7. Aggressive Commercial Practice - EU Directive 2005/29/EC: Withholding fully paid goods to demand an additional surcharge is
+classified as an "Aggressive Commercial Practice" under the EU Unfair Commercial Practices Directive.
+PART 3: MY DEMAND
+Since I have already paid the full amount (EUR473.85) "under protest" to ensure my supply line isn't interrupted, I require you to:
+   Correct the Pricing Discrepancy: The 246L order (Subtotal EUR479.70) reduced to EUR431.73 with my 10% discount. I require the
+erroneous "Payment Due" balance of EUR150.85 to be waived immediately.
+   Process the Overpayment: The difference between my payment (EUR473.85) and the correct discounted total (EUR431.73) results
+in a surplus of EUR42.12. This amount must be credited back to my account.
+   Waive the EUR150 Fee: This fee is legally void. Remove the shipping charge and release the order immediately.
+   Future Terms: I am prepared to consolidate to a Monthly 200L+ schedule to reduce your logistical overhead, provided my 10%
+discount and Free Shipping status are formally preserved.
+I am setting a final deadline: Monday, Jan 19 at 6:00 PM.
+If I do not receive confirmation that the fee is waived and the shipment is released by this time, I will proceed with filing the formal
+complaints for Unfair Commercial Practices and Breach of Contract immediately on Tuesday morning.
+Expect no further warnings,
+Dolev Tenenboim--
+Seite 40/116
+Verbraucherschutz-Verstoßbericht
+End of Annex A
+Seite 41/116
+Verbraucherschutz-Verstoßbericht
+  DOKUMENT 2/3: ABLEHNUNG DER RÜCKERSTATTUNG
+  Datum: 20. Januar 2026
+  Quelle: data/eml_extract_refund_rejection_2026_01_20.md
+  EML Extract: BESTELLUNG #16045 ABLEHNUNG DER EINSEITIGEN RÜCKERSTATTUNG - HINWEIS AUF
+AUFSICHTSMASSNAHMEN
+Quelle EML: `BESTELLUNG #16045 ABLEHNUNG DER EINSEITIGEN RÜCKERSTATTUNG - HINWEIS AUF
+AUFSICHTSMASSNAHMEN - Dolev Tenenboim (dolev.tenenboim@gmail.com) - 2026-01-20 1817.eml`  
+Datum: Tue, 20 Jan 2026 18:17:07 +0100  
+Von: Dolev Tenenboim <dolev.tenenboim@gmail.com>  
+An: Made in Market <info@madeinmarket.eu>, Support Made in Market <support@madeinmarket.eu>  
+Betreff: BESTELLUNG #16045 ABLEHNUNG DER EINSEITIGEN RÜCKERSTATTUNG - HINWEIS AUF
+AUFSICHTSMASSNAHMEN--
+E-Mail-Text (extrahiert)
+PRELIMINARY STATEMENT
+This communication serves as a formal rejection of any settlement offers or attempted rescissions and establishes the final period for
+compliance prior to the initiation of legal proceedings.
+Regulatory filings and administrative complaints are currently being finalized for immediate submission.--
+I. PROCEDURAL HISTORY
+1. On 16 January 2026, I placed Bestellung #16045 and paid EUR473.85 via Revolut Instant Settlement. The contract was concluded
+upon acceptance of payment.
+2. On 17 January 2026 at 15:44, I served detailed written notice via WhatsApp setting forth the legal basis of this dispute and explicitly
+rejecting any cancellation or refund.
+3. On 17 January 2026, I set a final deadline: Monday, 19 January 2026 at 18:00 (CET) for confirmation of delivery.
+4. On 19 January 2026, you attempted a single telephone call at 13:23. No response was provided. No written communication
+followed. You had five (5) hours to respond in writing before the deadline. No attempt at performance or clarification was made.
+5. The deadline of 19 January 2026 at 18:00 expired without performance.
+6. On 20 January 2026, I served a Formal Notice of Default declaring you in Verzug pursuant to §§ 280, 286 BGB. I explicitly rejected
+any cancellation, withdrawal, or refund.
+7. On 20 January 2026, immediately prior to the issuance of the refund, you attempted a second telephone call. Consistent with your
+previous conduct, no message, text, or voicemail was provided. This constituted a singular, unrepeated contact attempt.
+8. Following this second insufficient contact attempt, you unilaterally issued a refund of EUR473.85 in direct contravention of my
+explicit written instructions.
+Seite 42/116
+--
+Verbraucherschutz-Verstoßbericht
+II. FORMAL REJECTION OF YOUR ATTEMPTED RESCISSION
+Pursuant to §§ 280, 281, 286 BGB, I hereby reject your unilateral refund and attempted rescission of the contract.
+The issuance of a refund does not extinguish the existing default. The attempted cancellation does not terminate my established
+contractual rights. The contract remains legally binding.
+The unilaterally issued refund is expressly rejected as a valid discharge of your contractual obligations. I maintain the demand for
+specific performance of the contract via delivery of the goods.
+The EUR473.85 has been received into my account without my consent. I am holding these funds as security pending resolution.
+Upon bestätigt delivery of Bestellung #16045, I will arrange return of these funds.--
+III. LEGAL STATUS
+You are in Default (Verzug).
+The deadline of 19 January 2026 at 18:00 has passed. You failed to perform. Your subsequent attempt to cancel the contract does
+not reset the clock. It aggravates the existing breach of duty.
+Pursuant to the German Civil Code (BGB), the following rights are hereby formally invoked:
+1. Right to Specific Performance (Erfüllung) pursuant to §§ 433, 281 BGB: This right is hereby ASSERTED. I maintain a definitive
+demand for the immediate delivery of the subject matter of the contract. The attempted rescission of the contract is rejected as legally
+ineffective.
+2. Right to Damages for Delay (Verzögerungsschaden) pursuant to §§ 280, 286 BGB: This right is FORMALLY RESERVED. The
+trader is liable for all material damages caused by the delay, including but not limited to statutory default interest, compensation for
+futile expenditures, and the costs of legal representation.
+3. Right to Damages in Lieu of Performance (Schadensersatz statt der Leistung) pursuant to § 281 Abs. 4 BGB: This right is
+FORMALLY RESERVED. I expressly reserve the right to execute a cover purchase (Deckungskauf) from a third-party supplier at your
+expense and to claim the total price differential as damages.
+I have not yet elected to claim damages in lieu of performance. I am demanding delivery. However, I expressly reserve the right to
+exercise § 281 Abs. 4 BGB at any time and pursue a cover purchase at your expense.--
+IV. NOTICE OF IMMEDIATE REGULATORY ACTION
+The deadline I set has passed. You have now compounded your breach with an illegal attempt to rescind the contract against my
+explicit written objection.
+I am proceeding with regulatory filings immediately.
+The following complaints are being prepared for submission:- Verbraucherzentrale (German Consumer Protection)- ASAE (Autoridade de Segurança Alimentar e Económica - Portugal)- Livro de Reclamações (Portuguese Official Complaints Register)
+Seite 43/116
+Verbraucherschutz-Verstoßbericht- EU Online Dispute Resolution (ODR) Platform- Revolut - Formal Merchant Misconduct Report--
+V. FINAL PERIOD FOR VOLUNTARY REMEDIATION
+I am not required to offer you any further opportunity to perform. You have already missed one deadline and attempted illegal
+rescission.
+However, in the interest of resolution, I am prepared to suspend the filing of regulatory complaints for a period of twelve (12) hours
+from the timestamp of this communication.
+If, within that period, you provide written confirmation that you will:
+1. Reverse the cancellation and reinstate Bestellung #16045;
+2. Apply my 10% Recurring Discount (corrected total: EUR431.73);
+3. Ship the order immediately with EUR0 shipping as advertised;
+4. Credit the EUR22.12 overpayment to my account;
+5. Confirm preservation of my account terms for future orders;
+Compliance with the aforementioned demands within the designated timeframe will result in the formal settlement of this dispute.
+Failure to comply will result in the immediate and unconditional withdrawal of this resolution offer and the subsequent initiation of the
+administrative and judicial proceedings detailed herein.
+This period serves as a final opportunity for the voluntary cure of your default. No further warnings or extensions will be granted.--
+VI. CONSEQUENCES OF NON-COMPLIANCE
+If written confirmation is not received within the designated twelve (12) hour period:
+1. Regulatory Filing: All prepared regulatory and administrative complaints will be filed immediately and without further warning.
+2. Legal Escalation: I reserve the right to refer this matter to external counsel for judicial enforcement. In such an event, all legal fees
+(calculated pursuant to the RVG) shall be claimed as damages for delay (Verzugsschaden) under § 286 BGB.
+3. Cover Purchase: I reserve the right to exercise my rights under § 281 Abs. 4 BGB, perform a cover purchase (Deckungskauf), and
+pursue your company for the total price differential.
+4. Public Record: Detailed factual reviews and documentation of this conduct will be published on Trustpilot, Google, and relevant
+consumer protection forums.
+I expressly reserve all rights and remedies available under law.--
+VII. EVIDENCE PRESERVED
+Complete documentary evidence is preserved and will be submitted to all regulatory bodies and courts:- WhatsApp communications (timestamped)- Shipping policy (Item 12) with concealed surcharge clause- "Free Shipping >EUR99" advertising (screenshots)- Payment receipt (Revolut Instant Settlement, 16 January 2026)- Cancellation/refund notification (20 January 2026)- Records of two (2) insufficient telephone contact attempts (19 Jan and 20 Jan)
+Seite 44/116
+Verbraucherschutz-Verstoßbericht- Formal Notice of Default (20 January 2026)- Written rejection of cancellation (17 January 2026, 15:44)- Written rejection of cancellation (20 January 2026)- This communication--
+VIII. DEMAND
+Specific Performance is hereby demanded.
+Delivery of Bestellung #16045 is required in strict accordance with the contracted terms: 10% recurring discount applied, free shipping
+as advertised.
+I do not accept your refund as settlement. I do not accept monetary compensation in lieu of delivery. I do not accept substitute goods.
+The contract remains in force. You are in default. Immediate performance is required.
+All further communication must be in writing.--
+Mit freundlichen Grüßen submitted,
+Dolev Tenenboim  
+Frankfurt am Main, Germany
+Seite 45/116
+Verbraucherschutz-Verstoßbericht
+  DOKUMENT 3/3: VERBINDLICHE BESTÄTIGUNG
+  Datum: 22. Januar 2026
+  Quelle: data/eml_extract_binding_confirmation_2026_01_22.md
+  EML-Auszug: Verbindliche Bestätigung - Wiederhergestelltes Abonnement
+Quelle EML: `Verbindliche Bestätigung - Wiederhergestelltes Abonnement - Dolev Tenenboim (dolev.tenenboim@gmail.com) 
+2026-01-22 0800.eml`  
+Datum: Thu, 22 Jan 2026 08:00:00 +0100  
+Von: Dolev Tenenboim <dolev.tenenboim@gmail.com>  
+An: Made in Market <info@madeinmarket.eu>, Support Made in Market <support@madeinmarket.eu>  
+Betreff: Verbindliche Bestätigung - Wiederhergestelltes Abonnement  
+Anhang: Verbindliche_Bestätigung_Reinstated_Subscription_2026-01-22.pdf--
+E-Mail-Text (Klartext)
+Sehr geehrtes Made-in-Market-Team,
+Anbei die Verbindliche Bestätigung des wiederhergestellten Abonnementvertrags.
+Wie in Artikel V dargelegt kann die Annahme durch schriftliche Antwort oder durch Leistung bestätigt werden, nämlich durch
+Bearbeitung und Versand der nächsten wöchentlichen Bestellung.
+Mit freundlichen Grüßen  
+Dolev Tenenboim
+Seite 46/116
+Verbraucherschutz-Verstoßbericht
+TEIL 3: E-MAIL-KORRESPONDENZ (28 E-Mails)
+Chronologische Dokumentation der gesamten E-Mail-Kommunikation mit dem Händler.
+ÜBERSICHT: E-Mail-Index
+Nr. Datum Von Betreff
+1 23.11.2025, 10:1 Made in Market (info@made... Your next subscription order is coming up
+2 26.11.2025, 15:5 Rebecca Giulia Marques (r... Message from Made in Market Orders 15073 and ...
+3 28.11.2025, 22:0 Made in Market (info@made... ? Countdown to Delivery Cutoff: 13 Days Left!
+4 30.11.2025, 10:1 Made in Market (info@made... Your next subscription order is coming up
+5 07.12.2025, 10:1 Made in Market (info@made... Your next subscription order is coming up
+6 07.12.2025, 13:2 Made in Market (info@made... Your subscription was successfully canceled
+7 08.12.2025, 13:3 Dolev Tenenboim (dolev.te... Order Adjustment for This Week
+8 10.01.2026, 17:4 Made in Market (info@made... Bestellung #15977 bestätigt
+9 10.01.2026, 17:4 Made in Market (info@made... Subscription order #15977 bestätigt
+10 10.01.2026, 19:1 Made in Market (info@made... ? Your Bestellung #15977 has been updated
+11 14.01.2026, 10:1 Made in Market (info@made... Your next subscription order is coming up
+12 15.01.2026, 13:3 Made in Market (info@made... Bestellung #15977 wurde storniert
+13 15.01.2026, 23:3 Made in Market (info@made... Bestellung #16045 bestätigt
+14 15.01.2026, 23:3 Made in Market (info@made... ? Your Bestellung #16045 has been updated
+15 20.01.2026, 15:2 Dolev Tenenboim (dolev.te... BESTELLUNG #16045 - 246 LITERS - VERZUGSERKLÄ...
+16 20.01.2026, 14:2 Made in Market (info@made... Bestellung #16045 wurde storniert
+17 20.01.2026, 18:1 Dolev Tenenboim (dolev.te... BESTELLUNG #16045 ABLEHNUNG DER EINSEITIGEN R...
+18 21.01.2026, 10:1 Made in Market (info@made... Your next subscription order is coming up
+19 22.01.2026, 08:0 Dolev Tenenboim (dolev.te... Verbindliche Bestätigung - Wiederhergestellte...
+20 24.01.2026, 10:0 Made in Market (info@made... Bestellung #16142 bestätigt
+21 24.01.2026, 10:0 Made in Market (info@made... Bestellung #16142 wurde storniert
+22 24.01.2026, 10:0 Made in Market (info@made... Bestellung #16144 bestätigt
+23 24.01.2026, 10:0 Made in Market (info@made... Bestellung #16144 wurde storniert
+24 25.01.2026, 10:0 Made in Market (info@made... Bestellung #16161 bestätigt
+25 25.01.2026, 10:0 Made in Market (info@made... Bestellung #16161 wurde storniert
+26 28.01.2026, 10:1 Made in Market (info@made... Your next subscription order is coming up
+27 31.01.2026, 10:0 Made in Market (info@made... Bestellung #16245 bestätigt
+28 31.01.2026, 10:0 Made in Market (info@made... Bestellung #16245 wurde storniert
+DETAILLIERTE E-MAIL-DOKUMENTATION
+  E-MAIL 1/28
+  Betreff: Your next subscription order is coming up
+  Datum: 23.11.2025, 10:10 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+Seite 47/116
+  Made in Market
+Verbraucherschutz-Verstoßbericht-------------------------------------------
+Your subscription order will be charged soon-------------------------------------------
+Your upcoming subscription order of EUR109,20 for
+Skimmed Milk Zer0% Lactose - 1L will be charged soon. You can
+make changes to this order before Nov 26.
+Manage your subscription 
+( https://account.madeinmarket.eu/pages/6971b1a1-27f6-4c27-b8b0-3009fd3b921d/subscriptions/22578037060 )
+Order summary------------
+Skimmed Milk Zer0% Lactose - 1L × 70 Deliver every
+week, 20% off
+EUR109,20
+Subtotal
+EUR109,20
+Shipping
+EUR0,00
+Taxes
+EUR7,14
+Total
+EUR109,20 EUR
+Customer information-------------------
+Shipping address---------------
+Dolev Tenenboim
+Lyoner str 52 g
+60528 Frankfurt am main
+Germany
+Billing address--------------
+Dolev Tenenboim
+Lyoner str 52 g
+60528 Frankfurt am main
+Germany
+Seite 48/116
+Verbraucherschutz-Verstoßbericht
+Payment------
+Mastercard
+ending with 3780
+Shipping method--------------
+FREE Shipping - UPS Standard®
+If you have any questions, reply to this email or
+contact us at info@madeinmarket.eu
+Seite 49/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 2/28
+  Betreff: Message from Made in Market Orders 15073 and 15179 - Estimated Dispatch Date
+  Datum: 26.11.2025, 15:57 Uhr
+  Von: Rebecca Giulia Marques (r.marques@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Made in Market
+Dear Mr. Tenenboim,
+I hope you are well.
+I am writing to inform you that we expect to dispatch order 15073
+next Wednesday. We will also proceed with the shipment of order
+15179 as part of the same dispatch plan.
+If you would like to make any changes or have any questions
+regarding these shipments, please let us know and we will be
+happy to assist.
+Best regards.
+Human score 
+( https://www.trustpilot.com/review/madeinmarket.eu?utm_medium=Trustbox&utm_source=EmailNewsletter1 )
+ Trustpilot Stars 
+( https://www.trustpilot.com/review/madeinmarket.eu?utm_medium=Trustbox&utm_source=EmailNewsletter1 )
+ number of reviews 
+( https://www.trustpilot.com/review/madeinmarket.eu?utm_medium=Trustbox&utm_source=EmailNewsletter1 )
+ Trustpilot Logo 
+( https://www.trustpilot.com/review/madeinmarket.eu?utm_medium=Trustbox&utm_source=EmailNewsletter1 )
+If you have any questions, reply to this email or
+contact us at info@madeinmarket.eu
+Seite 50/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 3/28
+  Betreff: ? Countdown to Delivery Cutoff: 13 Days Left!
+  Datum: 28.11.2025, 22:04 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  <!DOCTYPE html><html style="height: 100% !important; width: 100% !important; font-family: &#39;Helvetica Neue&#39;, Helvetica,
+system-ui, -apple-system, Arial, sans-serif; font-weight: 400; font-style: normal; line-height: 1.5; font-size: 16px; overflow-wrap:
+break-word; word-wrap: break-word; word-spacing: normal; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; margin: 0
+auto; padding: 0;"><head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="format-detection" content="telephone=no, date=no, address=no, email=no, url=no"/>
+    <!-- fixes email not full width ios gmail -->
+    <meta name="x-apple-disable-message-reformatting"/>
+    <title></title>
+    <!-- Theme-Name: shopify --><!-- Theme-Version: 1.21 -->
+    <!-- Outlook font fallback -->
+    <!--[if mso]>
+      <style>
+        * {
+            font-family:sans-serif !important;
+        }
+      </style>
+    <![endif]-->
+    <style type="text/css" data-shopify-email="" data-premailer="ignore"> /* Desktop column classes need to be on top of the one in
+the media query for mobile. */ .one-col .column { max-width: 100% !important; } .two-col .column { max-width: 50% !important; }
+.three-col .column { max-width: 33.3% !important; } .desktop-and-mobile-grid-padding { padding-top: 20px; }
+.desktop-and-mobile-grid-loose-padding { padding-top: 2
+[... weitere Inhalte gekürzt ...]
+Seite 51/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 4/28
+  Betreff: Your next subscription order is coming up
+  Datum: 30.11.2025, 10:10 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Made in Market-------------------------------------------
+Your subscription order will be charged soon-------------------------------------------
+Your upcoming subscription order of EUR109,20 for
+Skimmed Milk Zer0% Lactose - 1L will be charged soon. You can
+make changes to this order before Dec 3.
+Manage your subscription 
+( https://account.madeinmarket.eu/pages/6971b1a1-27f6-4c27-b8b0-3009fd3b921d/subscriptions/22578037060 )
+Order summary------------
+Skimmed Milk Zer0% Lactose - 1L × 70 Deliver every
+week, 20% off
+EUR109,20
+Subtotal
+EUR109,20
+Shipping
+EUR0,00
+Taxes
+EUR7,14
+Total
+EUR109,20 EUR
+Customer information-------------------
+Shipping address---------------
+Dolev Tenenboim
+Lyoner str 52 g
+Seite 52/116
+Verbraucherschutz-Verstoßbericht
+60528 Frankfurt am main
+Germany
+Billing address--------------
+Dolev Tenenboim
+Lyoner str 52 g
+60528 Frankfurt am main
+Germany
+Payment------
+Mastercard
+ending with 3780
+Shipping method--------------
+FREE Shipping - UPS Standard®
+If you have any questions, reply to this email or
+contact us at info@madeinmarket.eu
+Seite 53/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 5/28
+  Betreff: Your next subscription order is coming up
+  Datum: 07.12.2025, 10:10 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Made in Market-------------------------------------------
+Your subscription order will be charged soon-------------------------------------------
+Your upcoming subscription order of EUR109,20 for
+Skimmed Milk Zer0% Lactose - 1L will be charged soon. You can
+make changes to this order before Dec 10.
+Manage your subscription 
+( https://account.madeinmarket.eu/pages/6971b1a1-27f6-4c27-b8b0-3009fd3b921d/subscriptions/22578037060 )
+Order summary------------
+Skimmed Milk Zer0% Lactose - 1L × 70 Deliver every
+week, 20% off
+EUR109,20
+Subtotal
+EUR109,20
+Shipping
+EUR0,00
+Taxes
+EUR7,14
+Total
+EUR109,20 EUR
+Customer information-------------------
+Shipping address---------------
+Dolev Tenenboim
+Lyoner str 52 g
+Seite 54/116
+Verbraucherschutz-Verstoßbericht
+60528 Frankfurt am main
+Germany
+Billing address--------------
+Dolev Tenenboim
+Lyoner str 52 g
+60528 Frankfurt am main
+Germany
+Payment------
+Mastercard
+ending with 3780
+Shipping method--------------
+FREE Shipping - UPS Standard®
+If you have any questions, reply to this email or
+contact us at info@madeinmarket.eu
+Seite 55/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 6/28
+  Betreff: Your subscription was successfully canceled
+  Datum: 07.12.2025, 13:21 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Made in Market-----------------------------
+Your subscription was canceled-----------------------------
+You will not receive any upcoming orders.
+Manage your subscription 
+( https://account.madeinmarket.eu/pages/6971b1a1-27f6-4c27-b8b0-3009fd3b921d/subscriptions/22578037060 )
+If you have any questions, reply to this email or
+contact us at info@madeinmarket.eu
+Seite 56/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 7/28
+  Betreff: Order Adjustment for This Week
+  Datum: 08.12.2025, 13:35 Uhr
+  Von: Dolev Tenenboim (dolev.tenenboim@gmail.com)
+  An: Made in Market (info@madeinmarket.eu)
+  Inhalt:
+  Hello Made in Market team,
+Since you are sending double the amount this week, I would like to request
+that this week's order be skipped.
+Please confirm that you have received this request
+Warm regards
+Seite 57/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 8/28
+  Betreff: Bestellung #15977 bestätigt
+  Datum: 10.01.2026, 17:48 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Thank you for your purchase!
+Made in Market
+Bestellung #15977---------------------------
+Thank you for your purchase!---------------------------
+We're getting your order ready to be shipped. We will
+notify you when it has been sent.
+View your order 
+(
+https://www.madeinmarket.eu/64373031135/orders/a47946b12378430c79ce7c241be14b14/authenticate?key=shcct_aHhoRHk2MEty
+RUZNcERCOEZWdWY0Y1ZyYXFVSm1WSlBrYVZaNGNYZDBnajFhWGQ1RUYxeWQ1NElJcXJxeWhRSEVEa3RlbHorRjNrMzB2Y
+UVERHFCQ1hSVHdRNERzVzBWQklwdndaSFJzMVNSNHFOenlKeUVwQzFnUHNYTmc4UnJlWmFjVW8xZWNUTHZpdFk3MHJLVz
+ExZDFDWGREMzh5WVlUWmJMbm41aG9oSzJBOHJML2hZTm1pQUdUaWs5TEw5a29ZOHV1Zmt5ZG1IdXpmQkhXeHdXUWx0R
+WF1SG1oc0xpTVhHaDQ5WFR3UElrUEwvTVNhNmhidVBsWVN6LzBPTmxTUFBWWnNIL2ppQ0VhMVp4L2xhWGxKdDh3Q0N2MT
+NpY056cjFkVFVWT2VFQ1BNdTROazRzTEgzV2Z6c1JGTzl2dkdsNXVQTkJjSjcyQXU5WDRvVHZPVEhWTUQ5d3FGN1NmUzR6Sl
+NlSzBMRUx5U3VwTHBUVndCZlM3M0VtN3dxRVUyYUFrSkVGazkrRnZXeUlzTzlXK0VBbFV5NXB3UXhqWWR6Q0NBbWxLcGRDZ
+zZSQUMvZXlrSGNGQWlNK2F1d1RCTUlxbHlkTFo0K0pra2Y3c2o0ZnZ4OVo3MEpSN0owL1FrMXhFR2xTNXFKMjdBdVVYQ0dyMm
+JPWnF6SUNTLzJZWDRQYlRqS1dpVkRZVGxjVCtSOTVoa0dPWnFPWmRwTFZudXVlcGpPZlc4c0oyNUhLVnRrM21rVTdudTBBME
+oydGYreS9Haz0tLUVJcXJyUjRkcnllcWV0OS8tLVpBeHRKUFpOaE5SYnlSRVRJNjJ4alE9PQ&syclid=c3667eac-e317-4db0-9fad-b8b
+a7b20ad83 )
+or Visit our store 
+( https://www.madeinmarket.eu/en-eu?syclid=b58c1cde-a266-44cc-8ec8-f4b1f2416f45 )
+Order summary------------
+Skimmed Milk Lactose Free - 1L × 70
+Deliver every week, 10% off
+EUR123,20
+Subtotal
+EUR123,20
+Shipping
+Seite 58/116
+Verbraucherschutz-Verstoßbericht
+EUR0,00
+Taxes
+EUR8,
+[... weitere Inhalte gekürzt ...]
+Seite 59/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 9/28
+  Betreff: Subscription order #15977 bestätigt
+  Datum: 10.01.2026, 17:48 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Made in Market
+Bestellung #15977----------------------------------------
+Thank you for your subscription purchase!----------------------------------------
+We will notify you when your order has been sent. You will be
+charged EUR123,20 every week for each additional upcoming order
+unless you make changes.
+View your order 
+(
+https://www.madeinmarket.eu/64373031135/orders/a47946b12378430c79ce7c241be14b14/authenticate?key=shcct_dGhXWDUrTlp
+CcEdhK2xZYzlMNVJVcVNoT3NrdmYra25neVZ4dGlFdzFVbUNGZnhpNDBWR2twNHEzaDF6UlY4QzJ2aWNKd1RNNFZRT3l5d05uS
+k5qNFpUa2VUNkUxL3NrS1lpdUp2RUFrYlhyLzRrR3B2cDJ5UG9Ta0JKZ0tMNXRwUnNEN1VTVUhzRitPMkdxMFF0NlVSLzZUK2xP
+MS9PR1lEM01TQUE0ZVN1ZXZISTBjaEwrTGhuNm9KQlJjbXc1QTBMcWpPNWM3Y0hPRGlIbC8wV25jZmNoT3RiVEU2d1J5UFVFT
+nVOMnVnOWYwc2dBVldrVHByc0c1c2tLbjA4UmxxcW5rTTg5MC9ZRjR0Z29MUC9UYThOSjBjSGQwUUMzb3Z5b3lTTklZUXA2TGxs
+NDNnakpSRmZXL3kvNG1JL2hmZDJXWXNpRElRWTNUdGEwcklhdVBoVkF3TUNrYjZHdjhteWlmc3NvTTdRNUljOGR1RnZNK2R1e
+mRoNFB5SENNMk43L3REUzlSdW1lWWZkTUp3SkdSRmt5Kzg1RFlTYlN0R0dXcjZjeHd4RUYxQ2Q1TWMwRmZNU2E4WllQbWNQ
+WEphRjliOUZQMWhpbXBvSnovYnpuZURYdkNnWVdDN0dUYVlOSVZUNzR1QmVNOVBzWnM4VU41ZUVPbEI0N2t1K0JqLzJDVG
+NiUHZFOUdUYVlJck84QUppcEVGbXZyOHpQaW9MSE5ZM0dBaThQSWhObmJDRkpDMHZocGJSUjhtRkxJc0JEVWQwOD0tLS9D
+M1A3cHBrTUZ2dS9ocmotLWVJMEZlTlNXK2w4eFpjeTNYdW1iYkE9PQ )
+or Manage your subscription 
+( https://account.madeinmarket.eu/pages/6971b1a1-27f6-4c27-b8b0-3009fd3b921d/subscriptions/25259049284 )
+Order summary------------
+Skimmed Milk Lactose Free - 1L × 70 Deliver every week,
+10% off
+[... weitere Inhalte gekürzt ...]
+Seite 60/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 10/28
+  Betreff: ? Your Bestellung #15977 has been updated
+  Datum: 10.01.2026, 19:11 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Made in Market
+Bestellung #15977-----------------------
+Payment of EUR53,20 is due-----------------------
+Your order has been updated to reflect recent changes. This may
+be due to an out-of-stock product, a substitution, or adjustments
+to the shipping fee for refrigerated items (Express Shipping) or
+multiple heavy and voluminous items like liquids.
+Please review the updated order details below. If you have any
+concerns or do not agree with the changes, feel free to reach out
+to us. If there is an outstanding balance, or further action is
+needed from you, your order may be delayed until it's resolved.
+You can also view and manage your order by clicking the button
+below.
+If you need assistance, please contact us by replying to this
+email, calling +351 210 508 653 ( tel:+351210508653 ), or
+messaging us on WhatsApp at +351 925 544 500 
+( https://wa.me/+351925544500 ).
+Pay now 
+( https://www.madeinmarket.eu/64373031135/order_payment/10545366860100?secret=851e40b5605d790f4f848736172b7758 )
+Order summary------------
+Skimmed Milk Lactose Free - 1L × 0
+Deliver every week, 10% off
+Removed 70 of 70
+EUR0,00
+Skimmed Milk Lactose Free - 1L × 70
+Added 70
+EUR136,50
+Seite 61/116
+Subtotal
+Verbraucherschutz-Verstoßbericht
+EUR136,50
+Shipping
+EUR39,90
+Estimated taxes
+EUR11,54
+Updated total
+EUR176,40
+Already paid
+EUR123,20
+Amount to pay
+EUR53,20 EUR
+Customer information-------------------
+Shipping address---------------
+Dolev Tenenboim
+Lyoner str 52 g
+60528 Frankfurt am main
+Germany
+Billing address--------------
+Dolev Te
+[... weitere Inhalte gekürzt ...]
+Seite 62/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 11/28
+  Betreff: Your next subscription order is coming up
+  Datum: 14.01.2026, 10:10 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Made in Market-------------------------------------------
+Your subscription order will be charged soon-------------------------------------------
+Your upcoming subscription order of EUR123,20 for
+Skimmed Milk Lactose Free - 1L will be charged soon. You can make
+changes to this order before Jan 17.
+Manage your subscription 
+( https://account.madeinmarket.eu/pages/6971b1a1-27f6-4c27-b8b0-3009fd3b921d/subscriptions/25259049284 )
+Order summary------------
+Skimmed Milk Lactose Free - 1L × 70 Deliver every week,
+10% off
+EUR123,20
+Subtotal
+EUR123,20
+Shipping
+EUR0,00
+Taxes
+EUR8,06
+Total
+EUR123,20 EUR
+Customer information-------------------
+Shipping address---------------
+Dolev Tenenboim
+Lyoner str 52 g
+Seite 63/116
+Verbraucherschutz-Verstoßbericht
+60528 Frankfurt am main
+Germany
+Billing address--------------
+Dolev Tenenboim
+Lyoner str 52 g
+60528 Frankfurt am main
+Germany
+Payment------
+Mastercard
+ending with 3450
+Shipping method--------------
+FREE Shipping - UPS Standard®
+If you have any questions, reply to this email or
+contact us at info@madeinmarket.eu
+Seite 64/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 12/28
+  Betreff: Bestellung #15977 wurde storniert
+  Datum: 15.01.2026, 13:38 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Your order wurde storniert
+Made in Market
+Bestellung #15977---------------------------
+Your order wurde storniert---------------------------
+.
+Refunded Items-------------
+Skimmed Milk Lactose Free - 1L × 70
+Deliver every week, 10% off
+Refunded
+EUR123,20
+Skimmed Milk Lactose Free - 1L × 70
+EUR136,50
+Subtotal
+EUR259,70
+Shipping
+EUR39,90
+Taxes
+EUR19,60
+Total
+EUR299,60 EUR
+Mastercard (ending in 3450)
+Seite 65/116
+Verbraucherschutz-Verstoßbericht
+EUR123,20
+If you have any questions, reply to this email or
+contact us at info@madeinmarket.eu
+Seite 66/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 13/28
+  Betreff: Bestellung #16045 bestätigt
+  Datum: 15.01.2026, 23:35 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Thank you for your purchase!
+Made in Market
+Bestellung #16045---------------------------
+Thank you for your purchase!---------------------------
+We're getting your order ready to be shipped. We will
+notify you when it has been sent.
+View your order 
+(
+https://www.madeinmarket.eu/64373031135/orders/274f2120e26dd3eb1aee0c00b769b224/authenticate?key=shcct_ZVNNSkN6ZW9
+PdXRqYkR6cWNmYlNJQk0zQzNlWStkTU91bGQxbWx2ZFVRd1VnZVh4Y3hHalN1czFJaTZ5dUpjRzBhNnJPbG5zVXY0ZjhOMDJJa
+DhDWkd2dDJJVHBaSUo1QkROa1Vzam9RL0paZWF6OHd4R2Z2Sy9XUThRVXQvb0h6dVVxOW1SVm03MzVCaG93RVZpM2ZEN1
+NmY1pUZUdFOXpFT0hadzZMYno5UnptZTdkbUg3Nzd0UnNtQmlzS0NvZ2hIWjJXL05FWVEwWFMyUW1GRTlLVCtaeVBNc1J5ZlhV
+OGt6ZDdKNXdFcTNnV0NoR1NIaDc1NDhFa2s4WnREUUVJOGJxa253ZkJVOFdJK0JtTzUrSnhtSzF6cnlsWjIwZkNlQndGTkV5N0xm
+dUdSNm96d3VweHI4YXdsZGtwMHJzNUlVa1ozNWIxRGtJcFpuUDdXYWRncjE4aWdJaDd4eWtMV3FTZXhLdzZXVE9pWWJucVdR
+M3hnbE5VdHBwMnhWY2pVZndwaTNEYm1ibCtIUWxZcE44S3pnYlgvcm54TDluQzhmQ3M4aEtpckVPV045K2dBRkVSem4vWDF4Z
+GtpQ0pZZVViMXZVNm5rVGk0SmI0VFJQaUJnaUJFNGVaUG5EeWlSd2dVUllpM1ZudDU2T1FFUWJyd01jbTEyenI1MmxZb1lsamFx
+RkRvSDBFajRxdlppVC9CLzFSQWVjb1h3bjBQNVc1T0FCUzkzc2xmZllKdXVKL0p0Y09TRlJzOGQxMzgxOXZCQT0tLVV5MkFhelJR
+ZXRKYTNKeG0tLWcvUlNzcHphQ3hvVzZUM1BaSGE0WkE9PQ&syclid=4074a12b-31e5-46d6-b67d-0833a75932e2 )
+or Visit our store 
+( https://www.madeinmarket.eu/en-eu?syclid=065dcbc6-03c2-4fe2-9d3d-3778ae789117 )
+Order summary------------
+Skimmed Milk Lactose Free - 1L × 243
+EUR473,85
+Subtotal
+EUR473,85
+Shipping
+EUR0,00
+Taxes
+Seite 67/116
+Verbraucherschutz-Verstoßbericht
+EUR31,00
+Total
+EUR473,85 EUR
+Cus
+[... weitere Inhalte gekürzt ...]
+Seite 68/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 14/28
+  Betreff: ? Your Bestellung #16045 has been updated
+  Datum: 15.01.2026, 23:37 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Made in Market
+Bestellung #16045------------------------
+Payment of EUR150,85 is due------------------------
+Your order has been updated to reflect recent changes. This may
+be due to an out-of-stock product, a substitution, or adjustments
+to the shipping fee for refrigerated items (Express Shipping) or
+multiple heavy and voluminous items like liquids.
+Please review the updated order details below. If you have any
+concerns or do not agree with the changes, feel free to reach out
+to us. If there is an outstanding balance, or further action is
+needed from you, your order may be delayed until it's resolved.
+You can also view and manage your order by clicking the button
+below.
+If you need assistance, please contact us by replying to this
+email, calling +351 210 508 653 ( tel:+351210508653 ), or
+messaging us on WhatsApp at +351 925 544 500 
+( https://wa.me/+351925544500 ).
+Pay now 
+( https://www.madeinmarket.eu/64373031135/order_payment/10553933529412?secret=d291fa97f4f99856ec660eba31b6869e )
+Order summary------------
+Skimmed Milk Lactose Free - 1L × 246
+Added 3
+EUR479,70
+Subtotal
+EUR479,70
+Shipping
+EUR145,00
+Seite 69/116
+Estimated taxes
+Verbraucherschutz-Verstoßbericht
+EUR40,87
+Updated total
+EUR624,70
+Already paid
+EUR473,85
+Amount to pay
+EUR150,85 EUR
+Customer information-------------------
+Shipping address---------------
+Dolev Tenenboim
+Lyoner str 52 g
+60528 Frankfurt am main
+Germany
+Billing address--------------
+Dolev Tenenboim
+Lyoner str 52 g
+60528 Frankfurt am main
+Germany
+Shipping method-----------
+[... weitere Inhalte gekürzt ...]
+Seite 70/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 15/28
+  Betreff: BESTELLUNG #16045 - 246 LITERS - VERZUGSERKLÄRUNG (VERZUG) Payment Reference:
+EUR473.85 via 
+  Datum: 20.01.2026, 15:26 Uhr
+  Von: Dolev Tenenboim (dolev.tenenboim@gmail.com)
+  An: Made in Market (info@madeinmarket.eu), Support Made in Market (su...
+  Inhalt:
+  I.    FORMAL VERZUGSERKLÄRUNG
+The final deadline set for performance-*Monday, 19 January 2026 at 18:00
+(CET)*-has expired without delivery of goods or written confirmation from
+your side.
+*You are hereby formally declared to be in default (Verzug) pursuant to §§
+280, 286 of the German Civil Code (Bürgerliches Gesetzbuch - BGB).*
+I note for the record that you received my detailed communication via
+WhatsApp on 17 January 2026 at 15:44. You failed to respond in writing.
+*   You attempted a single telephone call on *Monday, 19 January 2026 at
+13:23*.
+*   You left no voicemail.
+*   You sent no text message.
+*   You provided *zero written response*.
+You had approximately five (5) hours between that unanswered call and the
+18:00 deadline to confirm your compliance via email, WhatsApp, or any other
+written medium. You chose silence. A single unanswered telephone call,
+absent any follow-up, does not constitute performance of the contract, nor
+does it constitute a valid response to the serious legal allegations set
+forth herein.
+???????????????????????????????????????????????????????????????????????????????
+II.   REJECTION OF RESCISSION - DEMAND FOR SPECIFIC PERFORMANCE
+*I hereby explicitly reject any cancellation, withdrawal, or refund.*
+I have paid for the goods in full. I demand *immediate delivery of the
+fully paid order without any surcharge* (Erfüllung / Specific Performance).
+This order consists of essential food products which constitute a strict
+necessity for 
+[... weitere Inhalte gekürzt ...]
+Seite 71/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 16/28
+  Betreff: Bestellung #16045 wurde storniert
+  Datum: 20.01.2026, 14:29 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Your order wurde storniert
+Made in Market
+Bestellung #16045---------------------------
+Your order wurde storniert---------------------------
+.
+Refunded Items-------------
+Skimmed Milk Lactose Free - 1L × 246
+Refunded
+EUR479,70
+Subtotal
+EUR479,70
+Shipping
+EUR145,00
+Taxes
+EUR40,87
+Total
+EUR624,70 EUR
+Mastercard (ending in 3450)
+EUR473,85
+Refund
+Mastercard
+Seite 72/116
+Verbraucherschutz-Verstoßbericht- EUR473,85
+If you have any questions, reply to this email or
+contact us at info@madeinmarket.eu
+Seite 73/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 17/28
+  Betreff: BESTELLUNG #16045 ABLEHNUNG DER EINSEITIGEN RÜCKERSTATTUNG - HINWEIS AUF
+AUFSICHTSMASSNAHM
+  Datum: 20.01.2026, 18:17 Uhr
+  Von: Dolev Tenenboim (dolev.tenenboim@gmail.com)
+  An: Made in Market (info@madeinmarket.eu), Support Made in Market (su...
+  Inhalt:
+                              PRELIMINARY STATEMENT
+This communication serves as a formal rejection of any settlement offers or
+attempted rescissions and establishes the final period for compliance prior
+to the initiation of legal proceedings.
+Regulatory filings and administrative complaints are currently being
+finalized for immediate submission.
+???????????????????????????????????????????????????????????????????????????????
+I.    PROCEDURAL HISTORY
+1.    On 16 January 2026, I placed Bestellung #16045 and paid EUR473.85 via Revolut
+      Instant Settlement. The contract was concluded upon acceptance of
+payment.
+2.    On 17 January 2026 at 15:44, I served detailed written notice via
+      WhatsApp setting forth the legal basis of this dispute and explicitly
+      rejecting any cancellation or refund.
+3.    On 17 January 2026, I set a final deadline: Monday, 19 January 2026
+      at 18:00 (CET) for confirmation of delivery.
+4.    On 19 January 2026, you attempted a single telephone call at 13:23.
+      No response was provided. No written communication followed. You had
+five (5) hours
+      to respond in writing before the deadline. No attempt at performance
+or clarification was made.
+5. *  The deadline of 19 January 2026 at 18:00 expired without performance.*
+6.    On 20 January 2026, I served a Formal Notice of Default declaring you
+      in Verzug pursuant to §§ 280, 286 BGB. I explicitly rejected any
+      cancellation, withdrawal, or refu
+[... weitere Inhalte gekürzt ...]
+Seite 74/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 18/28
+  Betreff: Your next subscription order is coming up
+  Datum: 21.01.2026, 10:10 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Made in Market-------------------------------------------
+Your subscription order will be charged soon-------------------------------------------
+Your upcoming subscription order of EUR123,20 for
+Skimmed Milk Lactose Free - 1L will be charged soon. You can make
+changes to this order before 24 Jan.
+Manage your subscription 
+( https://account.madeinmarket.eu/pages/6971b1a1-27f6-4c27-b8b0-3009fd3b921d/subscriptions/25259049284 )
+Order summary------------
+Skimmed Milk Lactose Free - 1L × 70 Deliver every week,
+10% off
+EUR123,20
+Subtotal
+EUR123,20
+Shipping
+EUR0,00
+Taxes
+EUR8,06
+Total
+EUR123,20 EUR
+Customer information-------------------
+Shipping address---------------
+Dolev Tenenboim
+Lyoner str 52 g
+Seite 75/116
+Verbraucherschutz-Verstoßbericht
+60528 Frankfurt am main
+Germany
+Billing address--------------
+Dolev Tenenboim
+Lyoner str 52 g
+60528 Frankfurt am main
+Germany
+Payment------
+Mastercard
+ending with 3450
+Shipping method--------------
+FREE Shipping - UPS Standard®
+If you have any questions, reply to this email or
+contact us at info@madeinmarket.eu
+Seite 76/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 19/28
+  Betreff: Verbindliche Bestätigung - Wiederhergestelltes Abonnement
+  Datum: 22.01.2026, 08:00 Uhr
+  Von: Dolev Tenenboim (dolev.tenenboim@gmail.com)
+  An: Made in Market (info@madeinmarket.eu), Support Made in Market (su...
+  Inhalt:
+  Sehr geehrtes Made-in-Market-Team,
+Anbei the Verbindliche Bestätigung of the reinstated
+subscription agreement.
+Wie in Artikel V dargelegt, kann die Annahme bestätigt werden by written reply or by
+performance, nämlich durch Bearbeitung und Versand der nächsten wöchentlichen Bestellung.
+Mit freundlichen Grüßen
+Dolev Tenenboim
+Seite 77/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 20/28
+  Betreff: Bestellung #16142 bestätigt
+  Datum: 24.01.2026, 10:02 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Thank you for your purchase!
+Made in Market
+Bestellung #16142---------------------------
+Thank you for your purchase!---------------------------
+We're getting your order ready to be shipped. We will
+notify you when it has been sent.
+View your order 
+(
+https://www.madeinmarket.eu/64373031135/orders/79b8f0fce137dc787372c969449ba08e/authenticate?key=shcct_czFBQWF6UkJX
+bVlBVTBlWDA1Snh1bENPdnZrSkVTU3A0dDlpZlladUdGNWE0YmRNNzEzSStUT1grc0NkcGgzc2hRMXdTdHFzQkxJWHlhL05ZTy9
+2cnl4dmNkNUNkMDlGNVdYK2Qxb1hFL0VjMnJwV00veVNxRm9aZGhHTmpsclE2OW91V2Y3TWtOck1VUnZBNHpITmVmRVFPTzlz
+ZHBobGlmQmFsb2tpK3FLckZKOW5wUm5rT0R4cVc1V3BVbzU1MWlIb0FkUWlqS3dkUTdOSWpSYlZJRm5tb2JJRjJqVHdYL29PcG
+FhM1VWYTNSdjk4SHpPK3czeGpidlVkaEU4akZFaE5FY2ZmR05nTkVpakVEQWJncDVkU0kxdTA5UDN3bXlzYzRRU2xhTWZYNjJa
+RGNUQVlMT29HWVBnMU9wOUtRVkNNUVZrcldMWnRDYlBKM1pQNHVRMU1OczZ1RlhjN2FIVFQxSTF1ZXdaS0dsSU13MnU1Zk
+xtL1p2cnNubDdKOC91eitOMkNFamRJNXl6U0NxbHlNckMwRGZUc2F3QlFJTWVJOVl2c2lVOUc3dGNjSUJvelorekxpdFFzVEJ0Tnlw
+UjNrZlJoUWRGMDc5ZjlyNWp1NEsyZWl2VEx1YVYvd2dMWURhaExDZGdiU29sVUM4ZU0yejJqbDZLUkt0cDZjbnhzUk83RGJHalFS
+WlNaL2NWUFRQTG5xN1YvdzhBOHNSdXBYcHdnNE4ySjhzbzdaaTZsVTNIWUVjV0RHOWRBaEEwbk43OD0tLW9PVk84U2hMTW
+RTUjFqa1ktLTYzS1Vvd1pjM24vRUpmT3l4RWVBdHc9PQ&syclid=0d88c9f8-2ca1-47e7-90b8-25b89f30094e )
+or Visit our store 
+( https://www.madeinmarket.eu/en-eu?syclid=d11b3fe6-bab8-4dd7-a72f-4279246cb614 )
+Order summary------------
+Skimmed Milk Lactose Free - 1L × 70
+Deliver every week, 10% off
+EUR123,20
+Subtotal
+EUR123,20
+Shipping
+EUR0,00
+Seite 78/116
+Verbraucherschutz-Verstoßbericht
+Taxes
+EUR8,
+[... weitere Inhalte gekürzt ...]
+Seite 79/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 21/28
+  Betreff: Bestellung #16142 wurde storniert
+  Datum: 24.01.2026, 10:02 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Your order wurde storniert
+Made in Market
+Bestellung #16142---------------------------
+Your order wurde storniert---------------------------
+.
+Refunded Items-------------
+Skimmed Milk Lactose Free - 1L × 70
+Deliver every week, 10% off
+Refunded
+EUR123,20
+Subtotal
+EUR123,20
+Shipping
+EUR0,00
+Taxes
+EUR8,06
+Total
+EUR123,20 EUR
+If you have any questions, reply to this email or
+contact us at info@madeinmarket.eu
+Seite 80/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 22/28
+  Betreff: Bestellung #16144 bestätigt
+  Datum: 24.01.2026, 10:02 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Thank you for your purchase!
+Made in Market
+Bestellung #16144---------------------------
+Thank you for your purchase!---------------------------
+We're getting your order ready to be shipped. We will
+notify you when it has been sent.
+View your order 
+(
+https://www.madeinmarket.eu/64373031135/orders/235a4189f8f0c22ac11e634760a1e9c3/authenticate?key=shcct_MzVmVXE5SjMw
+MXBYOVBTYlNSTlFVeXd0M3lsaUtjdWhvbitYU0ZvWmJpdEhidTNnbmdseW03UENJSVZIUUpQc0Uxb0lPbFF0aGx2NkJPYnNabCto
+R0R2SFZtMmo0bzZjSGVqZDIzMjJFRDBNenRQSXN2aXB4TDBlSkp5dGwzODlZRjU0V3hIak9ubUNBTU8zdDAraHhYQ2ZVSHp5Ym
+VtOXlFWmhycHkreVlVVHBOck1SRzJyendyRnhVZjk5UjBwa1N4QnR6aFNXVVdMeUVlQTJoUThuN0xmc2dQTGgvb1lIM2N1dllGY2J
+oeEFRWCs1MGtIMXlZay9jWm1Ic3FyTjMxNTdDamI1Z0xiazJ4SVp5VGJhUmJBc21mWkYzZm1meGtXTHQwSzA5RWxRL0s5aVR4b
+jR6TWRHS1pvd2dKYXgwYzM5SG8wc2hBSVlOZEozRTByTmdKR1IyVmd1NUYwUDBsRGtLNGFiZmFsWVBmaGNJOHhYeVM5QU
+JYQ21sdFpOODZBNEo5MVQ2dlk1NjA0L0h0Lzg5MW85bHpwNWE0Z1ZnQ0ErKzIrZHZnTlVwdk05N09VSEphdCtHM0lPR1R1Ukdw
+bjJnOTdlSGM5UmUxM3NhbGVVbW1ORHhNNmFsSWkvdFlYQW5ZeXBZKzhkazluMjFnNHBoOUpXdHJPK1JUNWZDNzBNakN1bE
+dvTmQrL0JYT1JIMjRYRm02dVpzT21NRUZLdkJwNVRHQWltV3M3YStWcVNYZ0VWUHpwbDVQZXNnV1hOSkNwZz0tLTZrbGFLO
+TRZYjRlc2JUVHgtLUVqMUJ2YkF1dlFHRmFDL28rak1UVXc9PQ&syclid=815a339f-c6ad-420e-99cc-f3f2f17857b0 )
+or Visit our store 
+( https://www.madeinmarket.eu/en-eu?syclid=43dcb31d-c4b7-4342-9d07-d50bd8841238 )
+Order summary------------
+Skimmed Milk Lactose Free - 1L × 70
+Deliver every week, 10% off
+EUR123,20
+Subtotal
+EUR123,20
+Shipping
+EUR0,00
+Seite 81/116
+Verbraucherschutz-Verstoßbericht
+Taxes
+EUR8,
+[... weitere Inhalte gekürzt ...]
+Seite 82/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 23/28
+  Betreff: Bestellung #16144 wurde storniert
+  Datum: 24.01.2026, 10:02 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Your order wurde storniert
+Made in Market
+Bestellung #16144---------------------------
+Your order wurde storniert---------------------------
+.
+Refunded Items-------------
+Skimmed Milk Lactose Free - 1L × 70
+Deliver every week, 10% off
+Refunded
+EUR123,20
+Subtotal
+EUR123,20
+Shipping
+EUR0,00
+Taxes
+EUR8,06
+Total
+EUR123,20 EUR
+If you have any questions, reply to this email or
+contact us at info@madeinmarket.eu
+Seite 83/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 24/28
+  Betreff: Bestellung #16161 bestätigt
+  Datum: 25.01.2026, 10:02 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Thank you for your purchase!
+Made in Market
+Bestellung #16161---------------------------
+Thank you for your purchase!---------------------------
+We're getting your order ready to be shipped. We will
+notify you when it has been sent.
+View your order 
+(
+https://www.madeinmarket.eu/64373031135/orders/9343b62b01d0a745cb5a449e0a7acb60/authenticate?key=shcct_blFBMEtCUWc
+2ZDdxM0N0U21oY1hVZW40VXlqM21hSWNldmtXeTNYZ0l1Q3FVTFpYVkozZll1c0xhWHVaK3dNZ1hEU1lINEVybWdKQnM5RzlaRX
+lvd1NQZHNyS0s2TWh2TndiZFBUUGw1V2dIT1hnS3NVTU5KS0ZKZ3l4OUdxMzF6SHZlUlJ3QTdxc3ZMUDBFS3h6NTI0WjZrNFVBN
+XV6T0VWSWJRM2VMeW91bjdmbGZ4QXYyakFpUndBWXQ2UVlQeUlhK1RqbzVkcjBZQm1LejZkRkpGK0wxdkZPQVlJTXlOeVg5Uk
+pVL05DS2tMRElSNVVPaDNqRytHMnZEVytCNzh2SEdqWHZTK3NFRzFyOUw4NzJXQXRqeWh4UWxlWWZSZVBXS0VUM0pib3lC
+M21WTEhlZ0kwb0xXYUI1ZU51eCszRXJuRUFlcGxOWEFoN1o3dmRiQkQ5SHhOZFhTRmdYSFJjYjRBSnUxbDQ4aDZRK0lJYzRLZ
+DJpTkxvR3ErNkMrSkUwelc5TnBBWlY5TTRtS0QzYzFVbk42NDl2d3dEQlJsZGZXaWlYanVLUUw1VWVLdmRMVTlKcnJMa0xQQlYz
+QWEzaExLd2pYck8vTWg3SDNPT2tMV0lZbjdTbks0ZnRKRVdwQ2NaTEdXZ081UHV0bWJYc0VXcUp1WTZvcFkxbVh2K3ltTVpwbnh
+lczFVZ3htV2R6YWMyZk9mcnVLNHZ1NWlRdXllTkVVV0dMSmgzS2tLVXBRYWN0aEEydEcyODlCaFhYQXhJOD0tLUJVa0JkUkhPN
+HFhK0RrK2gtLUNPSVllZFVac2h4WmVNVXhBZ1hjMWc9PQ&syclid=d319d6aa-42f2-458c-8065-d531b194c79f )
+or Visit our store 
+( https://www.madeinmarket.eu/en-eu?syclid=cde80074-1aff-4269-81d6-1d61e6a773a7 )
+Order summary------------
+Skimmed Milk Lactose Free - 1L × 70
+Deliver every week, 10% off
+EUR123,20
+Subtotal
+EUR123,20
+Shipping
+EUR0,00
+Seite 84/116
+Verbraucherschutz-Verstoßbericht
+Taxes
+EUR8,
+[... weitere Inhalte gekürzt ...]
+Seite 85/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 25/28
+  Betreff: Bestellung #16161 wurde storniert
+  Datum: 25.01.2026, 10:02 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Your order wurde storniert
+Made in Market
+Bestellung #16161---------------------------
+Your order wurde storniert---------------------------
+.
+Refunded Items-------------
+Skimmed Milk Lactose Free - 1L × 70
+Deliver every week, 10% off
+Refunded
+EUR123,20
+Subtotal
+EUR123,20
+Shipping
+EUR0,00
+Taxes
+EUR8,06
+Total
+EUR123,20 EUR
+If you have any questions, reply to this email or
+contact us at info@madeinmarket.eu
+Seite 86/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 26/28
+  Betreff: Your next subscription order is coming up
+  Datum: 28.01.2026, 10:10 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Made in Market-------------------------------------------
+Your subscription order will be charged soon-------------------------------------------
+Your upcoming subscription order of EUR123,20 for
+Skimmed Milk Lactose Free - 1L will be charged soon. You can make
+changes to this order before Jan 31.
+Manage your subscription 
+( https://account.madeinmarket.eu/pages/6971b1a1-27f6-4c27-b8b0-3009fd3b921d/subscriptions/25259049284 )
+Order summary------------
+Skimmed Milk Lactose Free - 1L × 70 Deliver every week,
+10% off
+EUR123,20
+Subtotal
+EUR123,20
+Shipping
+EUR0,00
+Taxes
+EUR8,06
+Total
+EUR123,20 EUR
+Customer information-------------------
+Shipping address---------------
+Dolev Tenenboim
+Lyoner str 52 g
+Seite 87/116
+Verbraucherschutz-Verstoßbericht
+60528 Frankfurt am main
+Germany
+Billing address--------------
+Dolev Tenenboim
+Lyoner str 52 g
+60528 Frankfurt am main
+Germany
+Payment------
+Mastercard
+ending with 3450
+Shipping method--------------
+FREE Shipping - UPS Standard®
+If you have any questions, reply to this email or
+contact us at info@madeinmarket.eu
+Seite 88/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 27/28
+  Betreff: Bestellung #16245 bestätigt
+  Datum: 31.01.2026, 10:02 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Thank you for your purchase!
+Made in Market
+Bestellung #16245---------------------------
+Thank you for your purchase!---------------------------
+We're getting your order ready to be shipped. We will
+notify you when it has been sent.
+View your order 
+(
+https://www.madeinmarket.eu/64373031135/orders/cd8dc072634cbd776ff6b1022310ee90/authenticate?key=shcct_bHY3VUZpelVpU
+kltbUxPa2I0ZWkvYW9Xc2FmcXd0M0JjYWwxbWd3aWh6aWROckZxYy9nR3l4NUxxQmdmcngrTlZFamNmaWpUNy9FQUlKQU84Nz
+M5bVNIazRRKzB4MWNLSGZMZk5JSW5MZXErYlJZWCt3YmJ0dUhsdW9yRWJ0bmp4aXBpN1MyNnVLR3VPeUE2VnZ4VHB3UHF
+0UllIMW1FdUhFTWh6ZUJ4WUZ2YU5ReWlTd29XNXNKelFla1hUMkQ2OWVXaVdHSmY5aStZUXdjcHBRSEM3UFBFaVFBMnU3b0
+VSMU1oVS9iTVNncWtXckZDNk5EYklLTnBoQytkOTE0YXo0eGRoT2srQ2pzWFRzMXBzUU8wNWVMeThDVEdKY2lzNGg4RWdrS1l
+6NEFQOVFOeitjVzFvbHpiR0o0c0lKY1VxZ3hxTGJyczVlbUkwdVNDanlabm9IaW56SXpsYWdmSEdMeFF5N0J6WTVzOVcwOXY1eH
+dtR2gzbzlOdWcrNWZvVHNZdXhjbUJzYUdUc2hpaFo0QW5XWE55R2NURHllaDdpamQ0a2c2cE4rTmtjamlUdStWdHp6WGtzSmVn
+M29hcWpwajUvZ0RJU3YxdnNXUm1iZEd0QnlqZ2xJelNRYndKMmYzdG53TXRleHgzZ0trRjBoZHQ2eVpyVGFVNlBLb0NZVFN6cUx
+QcE5LTXgwN0htamw2MGQ3M0ZOUFg5cWdCcnhvZStmVEJzQkZKZlkwdGxyN1FuSGV1SmFIbVNBMFdUOEhDWDlIZz0tLVZvTk5
+5NEJ0YVY5cUdseGQtLXF3bkZlYndIZG5IWDdWdXBzZmRlalE9PQ&syclid=856361dd-cc0e-4e9c-abab-16a028750105 )
+or Visit our store 
+( https://www.madeinmarket.eu/en-eu?syclid=b3fff24a-df44-46bb-9708-4d96744a5e37 )
+Order summary------------
+Skimmed Milk Lactose Free - 1L × 70
+Deliver every week, 10% off
+EUR123,20
+Subtotal
+EUR123,20
+Shipping
+EUR0,00
+Seite 89/116
+Verbraucherschutz-Verstoßbericht
+Taxes
+EUR8,
+[... weitere Inhalte gekürzt ...]
+Seite 90/116
+Verbraucherschutz-Verstoßbericht
+  E-MAIL 28/28
+  Betreff: Bestellung #16245 wurde storniert
+  Datum: 31.01.2026, 10:02 Uhr
+  Von: Made in Market (info@madeinmarket.eu)
+  An: dolev.tenenboim@gmail.com
+  Inhalt:
+  Your order wurde storniert
+Made in Market
+Bestellung #16245---------------------------
+Your order wurde storniert---------------------------
+.
+Refunded Items-------------
+Skimmed Milk Lactose Free - 1L × 70
+Deliver every week, 10% off
+Refunded
+EUR123,20
+Subtotal
+EUR123,20
+Shipping
+EUR0,00
+Taxes
+EUR8,06
+Total
+EUR123,20 EUR
+If you have any questions, reply to this email or
+contact us at info@madeinmarket.eu
+Seite 91/116
+Verbraucherschutz-Verstoßbericht
+TEIL 4: WHATSAPP-KOMMUNIKATION
+Dokumentation der WhatsApp-Korrespondenz mit dem Händler.
+Hauptchat
+  System  *  11/12/2025, 13:47
+Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. Learn more.
+  ? Dolev Tenenboim  *  11/12/2025, 13:47
+UCAL bulk order
+Hi Made In Market Team,
+I'm following up here since I haven't received a reply to my email from Dec 9th and I want to get this resolved quickly.
+To summarize our last email exchange:
+You informed me that UCAL is discontinued and offered Parmalat as a replacement.
+I am willing to accept the Parmalat replacement only if you can confirm it meets these 3 specific conditions:
+Is it 0.5% fat or lower?
+Is it Lactose-free?
+Are the price and subscription terms exactly the same?
+If the answer is YES to all three, please proceed with the order/subscription. If there are any differences, please let me know.
+  ? Made in Market  *  11/12/2025, 13:49
+  ? Made in Market  *  11/12/2025, 13:49
+IMG-20251211-WA0001.jpg (file attached)
+  ? Made in Market  *  11/12/2025, 13:49
+IMG-20251211-WA0003.jpg (file attached)
+  ? Made in Market  *  11/12/2025, 13:49
+IMG-20251211-WA0002.jpg (file attached)
+  ? Dolev Tenenboim  *  11/12/2025, 13:55
+Confirmed. Please proceed with the order.
+  ? Dolev Tenenboim  *  19/12/2025, 14:37
+IMG-20251219-WA0010.jpg (file attached)
+Around 5 packages arrived punctured
+  ? Dolev Tenenboim  *  19/12/2025, 14:37
+The rest have arrived safely <This message was edited>
+  ? Made in Market  *  19/12/2025, 16:28
+Hello! ? Thank you for getting in touch with us.
+At the moment, we're experiencing a very high volume of messages and requests, so we kindly ask for a little more patience. We'll get
+Seite 92/116
+Verbraucherschutz-Verstoßbericht
+back to you as soon as possible and will be happy to help with anything you need.
+Thank you for your understanding! ?
+  ? Dolev Tenenboim  *  25/12/2025, 00:26
+IMG-20251225-WA0001.jpg (file attached)
+  ? Made in Market  *  25/12/2025, 00:26
+?? Olá! A equipe Made in Market agradece sua mensagem.
+Atualmente, estamos fora do horário de funcionamento. Nosso horário de atendimento é de segunda a sexta-feira, das 9h às 18h.
+Responderemos à sua mensagem assim que possível dentro do nosso horário de funcionamento. Obrigado pela sua paciência e
+compreensão!
+?? Hello! The Made in Market team thanks you for your message.
+We are currently outside our business hours. Our working hours are Monday to Friday, from 9:00 AM to 6:00 PM. We'll get back to
+you as soon as possible during our working hours. Thank you for your patience and understanding!
+  ? Dolev Tenenboim  *  25/12/2025, 00:26
+Is this drinkable?
+  ? Dolev Tenenboim  *  25/12/2025, 00:26
+IMG-20251225-WA0003.jpg (file attached)
+  ? Dolev Tenenboim  *  25/12/2025, 00:27
+IMG-20251225-WA0005.jpg (file attached)
+  ? Dolev Tenenboim  *  25/12/2025, 00:27
+IMG-20251225-WA0007.jpg (file attached)
+  ? Made in Market  *  27/12/2025, 10:38
+Guten Morgen ?
+vielen Dank für Ihre Nachricht.
+Wie auf unserer Website angegeben, befinden wir uns derzeit wegen der Weihnachtsferien geschlossen und sind ab dem 29.
+Dezember wieder für Sie da.
+Vielen Dank für Ihre Geduld und Ihr Verständnis ?
+Wir wünschen Ihnen schöne Feiertage ??
+Freundliche Grüße
+Ihr Made in Market Team
+  ? Dolev Tenenboim  *  13/01/2026, 12:19
+I have received an additional inquiry regarding the milk payment via email. Could you please address this matter, as my order is
+currently experiencing an unexplained delay?
+Your message:
+Payment of EUR53,20 is due
+Seite 93/116
+Verbraucherschutz-Verstoßbericht
+Your order has been updated to reflect recent changes. This may be due to an out-of-stock product, a substitution, or adjustments to
+the shipping fee for refrigerated items (Express Shipping) or multiple heavy and voluminous items like liquids.
+Please review the updated order details below. If you have any concerns or do not agree with the changes, feel free to reach out to
+us. If there is an outstanding balance, or further action is needed from you, your order may be delayed until it's resolved.
+You can also view and manage your order by clicking the button below.
+If you need assistance, please contact us by replying to
+  ? Made in Market  *  13/01/2026, 12:19
+?? Seja bem-vindo ao Made in Market®!
+Agradecemos por entrar em contato conosco e estamos felizes em poder ajudar.
+Nosso objetivo é proporcionar uma experiência culinária única e deliciosa, conectando culturas e levando você a uma jornada pelos
+sabores excepcionais do mundo. ?
+Como podemos tornar sua experiência gastronômica ainda mais especial? Em breve, responderemos a todas as suas perguntas.
+Conte conosco! ?
+?? Welcome to Made in Market®!
+Thank you for reaching out to us - we're delighted to assist you.
+Our mission is to offer a unique and delicious culinary experience, connecting cultures and taking you on a journey through
+exceptional flavors from around the world. ?
+How can we make your gastronomic journey even more special? We'll get back to you shortly with all the answers you need. Count
+on us! ?
+  ? Dolev Tenenboim  *  13/01/2026, 15:09
+  ? Dolev Tenenboim  *  13/01/2026, 18:44
+I require you to continue with this order immediately, as further delays are unacceptable.
+  ? Made in Market  *  13/01/2026, 18:44
+  ? Dolev Tenenboim  *  16/01/2026, 13:21
+Hello Made in Market Support,
+I am writing this to hopefully resolve the shipping fee issue on my current order of 246 Liters without further friction. After our multiple
+discussions, I feel it is important to lay out why the current demands are fundamentally unfair and why I am requiring a restoration of
+my original terms.
+Regarding this order, there are key factors that I need you to consider:
+1.  *ACCOUNT HISTORY & PRECEDENT:* My purchase history shows that my weekly 70L recurring orders were delayed multiple
+times, which your system subsequently consolidated into a single 180L shipment. This proves that fulfilling large orders under my free
+shipping terms is a standard procedure that your logistics team has handled before. The transition to this 246L order was prompted by
+these delivery inconsistencies, not a change in my needs.
+2.  *LEGAL BREACH ON ADVERTISED TERMS:* Your platform explicitly advertises "Free Shipping" for orders over a certain
+Seite 94/116
+Verbraucherschutz-Verstoßbericht
+threshold, and my account has a "10% Recurring Benefit." Conditioning the delivery of Order #16045 on the removal of this 10%
+discount to offset shipping costs is a violation of *§ 5 UWG (Bait Advertising) and Decree-Law 57/2008*. I paid EUR473.85 on Jan
+16-covering the full price of 246L-only to have the order "updated" later that same day with an additional EUR145 surcharge. Under *§
+312a para. 3 BGB and DL 24/2014*, such unilateral post-checkout surcharges require express consent and are otherwise legally void.
+Since my delivery address is in Germany, *EU Regulation 593/2008 (Rome I)* ensures I am protected by these laws regardless of
+your branch location.
+3.  *UNRESOLVED MATERIAL BREACHES & GOOD FAITH:* I want to be very clear: I have acted with extreme patience despite
+your prior performance failures. Cartons missing, rotten milk, and items contaminated with black sticky substances constitute material
+breaches of contract under *§ 433 BGB*. I have a full dossier ready regarding these unresolved damage claims and the c
+[... Text gekürzt ...]
+  ? Dolev Tenenboim  *  17/01/2026, 15:44
+I see that my previous communications are being ignored.
+To avoid any misunderstanding: I *explicitly reject any cancellation or refund*. I paid for the goods, and I demand their delivery
+(*Specific Performance*). This specific order is a *strict necessity* for my requirements and cannot be substituted.
+*PART 1: ACCOUNT HISTORY & YOUR CONDUCT*
+1. *Coercion to Bulk Orders:* My purchase history shows I maintained weekly *70L recurring orders* with a *10% discount* and *free
+shipping*. Your system repeatedly delayed/cancelled these orders, which you then consolidated into a single *180L shipment
+pre-Christmas*. This proves your logistics team has handled large orders under my original terms before. The transition to this *246L
+order* was prompted by *your delivery inconsistencies*, not a change in my needs.
+2. *Sneaky Discount Removal:* You coerced me into accumulating this bulk order to solve *your* shipping logistics, a sneaky tactic
+effectively designed to strip my *10% recurring discount*. I was willing to overlook this loss just to secure my supply. To now demand
+*further surcharges* on top of that is a *spit in the face* of a cooperative customer.
+3. *Unresolved Material Breaches:* I have acted with extreme patience despite your prior performance failures. Cartons with *rotten
+milk, and items contaminated with black sticky substances* constitute material breaches of contract under *§ 433 BGB*. 
+4. *Logistical Necessity:* I carefully calculated my available storage space, and *246 Liters is exactly the maximum capacity I have*.
+This is not an arbitrary number; it is a logistical necessity. I have already cleared my schedule and prepared my intake area
+specifically for this bulk delivery.
+*PART 2: LEGAL VIOLATIONS*
+You are currently in violation of your own written policies and multiple EU/German statutes:
+1. *Bad Faith Inducement (Coercion) - § 242 BGB:* You induced me to switch from weekly 70L orders to bulk orders to solve *your*
+logistics, then punishe
+[... Text gekürzt ...]
+  ? Dolev Tenenboim  *  17/01/2026, 15:46
+I am setting a final deadline: *Monday, Jan 19 at 6:00 PM.*
+If I do not receive confirmation that the fee is waived and the shipment is released by this time, I will proceed with filing the formal
+complaints for *Unfair Commercial Practices* and *Breach of Contract* immediately on Tuesday morning.
+Seite 95/116
+Verbraucherschutz-Verstoßbericht
+Expect no further warnings,
+Dolev Tenenboim
+  ? Made in Market  *  17/01/2026, 15:48
+?? Olá! A equipe Made in Market agradece sua mensagem.
+Atualmente, estamos fora do horário de funcionamento. Nosso horário de atendimento é de segunda a sexta-feira, das 9h às 18h.
+Responderemos à sua mensagem assim que possível dentro do nosso horário de funcionamento. Obrigado pela sua paciência e
+compreensão!
+?? Hello! The Made in Market team thanks you for your message.
+We are currently outside our business hours. Our working hours are Monday to Friday, from 9:00 AM to 6:00 PM. We'll get back to
+you as soon as possible during our working hours. Thank you for your patience and understanding!
+Seite 96/116
+Verbraucherschutz-Verstoßbericht
+TEIL 5: BILDBEWEISE (24 Bilder)
+Vollständige Sammlung aller Bildbeweise, organisiert nach Kategorie.
+ÜBERSICHT: Bildbeweise nach Kategorie
+Kategorie
+2 VERSANDRICHTLINIE
+Anzahl
+13
+4 AUFSCHLAG-BEWEISE
+6 PRODUKT/LIEFERUNG
+6
+5
+Beschreibung
+Screenshots der Versandrichtlinie vor un
+Beweise für versteckte Aufschläge
+Bilder der gelieferten Produkte
+Seite 97/116
+Verbraucherschutz-Verstoßbericht
+  5.2 VERSANDRICHTLINIE
+Screenshots der Versandrichtlinie vor und nach Änderungen
+Anzahl Bilder in dieser Kategorie: 13
+  Bild 1 (Kategorie 1/13): inbox_harassment_confirm_cancel.png
+Abb.: Bild 1
+  Bild 2 (Kategorie 2/13): revolut_transactions_charge_refund_1.png
+Seite 98/116
+Verbraucherschutz-Verstoßbericht
+Seite 99/116
+Verbraucherschutz-Verstoßbericht
+Abb.: Bild 2
+  Bild 3 (Kategorie 3/13): revolut_transactions_charge_refund_2.png
+Abb.: Bild 3
+  Bild 4 (Kategorie 4/13): revolut_transactions_charge_refund_3.png
+Seite 100/116
+Verbraucherschutz-Verstoßbericht
+Abb.: Bild 4
+  Bild 5 (Kategorie 5/13): revolut_transactions_charge_refund_4.png
+Seite 101/116
+Verbraucherschutz-Verstoßbericht
+Abb.: Bild 5
+  Bild 6 (Kategorie 6/13): revolut_transactions_charge_refund_5.png
+Seite 102/116
+Verbraucherschutz-Verstoßbericht
+Abb.: Bild 6
+  Bild 7 (Kategorie 7/13): shipping_policy_item12_back_down_feb2026.png
+Seite 103/116
+Verbraucherschutz-Verstoßbericht
+Abb.: Bild 7
+  Bild 8 (Kategorie 8/13): shipping_policy_pre_full_page.png
+Abb.: Bild 8
+  Bild 9 (Kategorie 9/13): shipping_policy_pre_hidden_clause.png
+Seite 104/116
+Verbraucherschutz-Verstoßbericht
+Abb.: Bild 9
+  Bild 10 (Kategorie 10/13): WhatsApp Image 2026-01-20 at 14.16.30 (1).jpeg
+Abb.: Bild 10
+  Bild 11 (Kategorie 11/13): WhatsApp Image 2026-01-20 at 15.21.08 (1).jpeg
+Abb.: Bild 11
+  Bild 12 (Kategorie 12/13): WhatsApp Image 2026-01-21 at 19.16.03 (1).jpeg
+Seite 105/116
+Verbraucherschutz-Verstoßbericht
+Abb.: Bild 12
+  Bild 13 (Kategorie 13/13): WhatsApp Image 2026-01-21 at 19.21.13 (1).jpeg
+Abb.: Bild 13
+Seite 106/116
+Verbraucherschutz-Verstoßbericht
+  5.4 AUFSCHLAG-BEWEISE
+Beweise für versteckte Aufschläge
+Anzahl Bilder in dieser Kategorie: 6
+  Bild 14 (Kategorie 1/6): surcharge proof smaller order older.PNG
+Abb.: Bild 14
+  Bild 15 (Kategorie 2/6): surcharge proof.PNG
+Abb.: Bild 15
+  Bild 16 (Kategorie 3/6): WhatsApp Image 2026-01-16 at 00.40.52.jpeg
+Seite 107/116
+Verbraucherschutz-Verstoßbericht
+Abb.: Bild 16
+  Bild 17 (Kategorie 4/6): WhatsApp Image 2026-01-16 at 00.41.58.jpeg
+Abb.: Bild 17
+  Bild 18 (Kategorie 5/6): WhatsApp Image 2026-01-16 at 00.43.01 (1).jpeg
+Abb.: Bild 18
+  Bild 19 (Kategorie 6/6): WhatsApp Image 2026-01-16 at 00.43.39.jpeg
+Seite 108/116
+Verbraucherschutz-Verstoßbericht
+Abb.: Bild 19
+Seite 109/116
+Verbraucherschutz-Verstoßbericht
+  5.6 PRODUKT/LIEFERUNG
+Bilder der gelieferten Produkte
+Anzahl Bilder in dieser Kategorie: 5
+  Bild 20 (Kategorie 1/5): IMG-20251219-WA0010.jpg
+Abb.: Bild 20
+  Bild 21 (Kategorie 2/5): IMG-20251225-WA0001.jpg
+Seite 110/116
+Verbraucherschutz-Verstoßbericht
+Abb.: Bild 21
+  Bild 22 (Kategorie 3/5): IMG-20251225-WA0003.jpg
+Seite 111/116
+Verbraucherschutz-Verstoßbericht
+Abb.: Bild 22
+  Bild 23 (Kategorie 4/5): IMG-20251225-WA0005.jpg
+Seite 112/116
+Verbraucherschutz-Verstoßbericht
+Abb.: Bild 23
+  Bild 24 (Kategorie 5/5): IMG-20251225-WA0007.jpg
+Seite 113/116
+Verbraucherschutz-Verstoßbericht
+Abb.: Bild 24
+Seite 114/116
+Verbraucherschutz-Verstoßbericht
+TEIL 6: FOLGESCHÄDEN — SPORTLICHE KARRIEREBEEINTRÄCHTIGUNG
+Rechtsgrundlage: §§ 280, 281, 286 BGB (Schadensersatz wegen Verzugs)
+I. Sachverhalt
+Der Kläger ist aktiver Spieler in der Verbandsliga (deutscher Regionalfußball). Die wöchentliche Belieferung mit 70 Litern laktosefreier Magermilch stellte eine wesentliche Komponente seiner leistungssportlichen Ernährung dar, die seinen spezifischen diätetischen Anforderungen auf diesem Wettkampfniveau entspricht.
+II. Ernährungsspezifischer Hintergrund
+Die Wahl dieses spezifischen Produkts — laktosefreie Magermilch (0% Fett) — basiert auf den individuellen Ernährungsbedürfnissen und diätetischen Präferenzen des Klägers. Die Unterbrechung der Versorgung zwang den Kläger, auf laktosefreie Milch mit höherem Fettgehalt auszuweichen, da dies die einzige verfügbare Alternative darstellte. Diese Ersatzprodukte entsprechen jedoch nicht den spezifischen diätetischen Anforderungen des Klägers.
+III. Kausalzusammenhang: Lieferunterbrechung → Erzwungene Ernährungsumstellung → Leistungsbeeinträchtigung → Degradierung
+Zeitraum | Ereignis
+Nov–Dez 2025 | Regelmäßige wöchentliche 70L-Lieferungen; Kläger Stammspieler der 1. Mannschaft (Team 11)
+16. Jan 2026 | Bestellung #16045 (246L) vollständig bezahlt — EUR 473,85 via Revolut Instant Settlement
+17. Jan 2026 | Beklagte verweigert Lieferung; fordert rechtswidrigen Aufschlag von EUR 150
+20. Jan 2026 | Einseitige Stornierung und Rückerstattung gegen ausdrücklichen schriftlichen Widerspruch des Klägers
+22. Jan 2026 | Verbindliche Bestätigung zur Wiederherstellung des Abonnements übermittelt — von Beklagter ignoriert
+24. Jan 2026 – fortlaufend | Systematische Vertragssabotage: 6+ dokumentierte Abbuchungs-/Stornierungszyklen, keinerlei Warenlieferung
+Winter 2025/26 | Kläger gezwungen, auf laktosefreie Milch mit höherem Fettgehalt auszuweichen
+Winter 2025/26 | Degradierung von der 1. Mannschaft zur 2. Mannschaft aufgrund von Konditionsproblemen
+IV. Erlittener Schaden
+1. Erzwungene ungünstige Ernährungsumstellung — Wechsel zu laktosefreier Milch mit höherem Fettgehalt als einzig verfügbare Alternative
+2. Beeinträchtigung der körperlichen Verfassung infolge der suboptimalen Ernährung
+3. Konditions- und Leistungsabfall im Training und Wettkampf
+4. Degradierung von der 1. Mannschaft (Team 11) zur 2. Mannschaft durch Trainerentscheidung
+5. Beeinträchtigung der sportlichen Entwicklung — reduzierte Sichtbarkeit für Scouts, eingeschränkte Karriereperspektiven
+V. Beweismittel
+Nr. 1 Mannschaftskader/Aufstellungen — Dokumentation der Zugehörigkeit zur 1. Mannschaft vor Januar 2026 sowie der Versetzung zur 2. Mannschaft
+Nr. 2 Fotografische Dokumentation — Nachweis der regelmäßigen Großmilchlagerung im Haushalt des Klägers
+Nr. 3 Zeitliche Korrelation — Lieferunterbrechung (Januar 2026) korreliert nachweislich mit Leistungsabfall und anschließender Degradierung
+Nr. 4 WhatsApp-Kommunikation 17.01.2026 — Kläger bezeichnete die Milchlieferung ausdrücklich als „strikte Notwendigkeit"
+VI. Rechtliche Würdigung
+Die Degradierung des Klägers von der 1. zur 2. Mannschaft stellt einen vorhersehbaren Folgeschaden gemäß § 280 Abs. 1, 2 BGB in Verbindung mit § 286 BGB dar. Die Beklagte wusste oder hätte bei Anwendung der im Verkehr erforderlichen Sorgfalt wissen müssen: wöchentlich 70 Liter (ungewöhnlich hohe Bestellmenge); Kläger bezeichnete die Milchlieferung am 17.01.2026 ausdrücklich als „strikte Notwendigkeit"; die Unterbrechung einer derart spezifischen Versorgung führt zwangsläufig zu erzwungenen Ernährungsumstellungen mit nachteiligen Folgen. Die Beklagte hat diese Hinweise schuldhaft ignoriert.
+VII. Schadensberechnung
+A. Monetärer Schaden: Bestellung #16045 bezahlt, nicht geliefert EUR 473,85 | Folgeschäden (Leistungsbeeinträchtigung, Degradierung, Karrierebeeinträchtigung) EUR 500,00 | Summe monetär EUR 973,85
+B. Nicht-monetärer Schaden — Spezifische Leistung: Wiederherstellung des Dauerschuldverhältnisses gemäß Verbindlicher Bestätigung vom 22.01.2026. Vertragskonditionen: wöchentlich 70L laktosefreie Magermilch, 10% Dauerrabatt, Versand EUR 0 bei Bestellungen über EUR 99, Laufzeit bis 22.01.2027. Geschätzter Gesamtwert des nicht-monetären Anspruchs: EUR 3.500,00
+C. Gesamtstreitwert: Monetär EUR 973,85 + Nicht-monetär EUR 3.500,00 = EUR 4.473,85
+VIII. Zeugenliste
+Zeuge: Eran Tenenboim | Verhältnis: Vater | Gegenstand: Bezeugt, dass die regelmäßige Versorgung mit laktosefreier Magermilch eine Notwendigkeit für den Kläger darstellt
+Seite 115/116
+Verbraucherschutz-Verstoßbericht
+(Teil 6 Folgeschäden — Fortsetzung Wirtschaftliche Bewertung)
+Wöchentlicher Bestellwert (mit 10% Rabatt): 70L × EUR 1,76 = EUR 123,20
+Jährlicher Lieferwert: EUR 123,20 × 52 = EUR 6.406,40
+Jährliche Ersparnis 10% Dauerrabatt: EUR 13,69 × 52 = EUR 711,88
+Jährliche Ersparnis kostenloser Versand: EUR 40,00 × 52 = EUR 2.080,00
+Gesamtwert der vertraglichen Vorteile pro Jahr: EUR 2.791,88
+Die vertraglich gesicherten Konditionen sind auf dem freien Markt nicht anderweitig erhältlich.
+Seite 116/116
+Verbraucherschutz-Verstoßbericht
+DOKUMENTENENDE
+Dieses Dokument enthält die vollständige Dokumentation aller Verstöße gegen Verbraucherschutzgesetze mit
+sämtlichen Beweismitteln sowie TEIL 6 Folgeschäden (sportliche Karrierebeeinträchtigung).
+Enthaltene Dokumentation:- 7 dokumentierte Rechtsverstöße- 3 formelle rechtliche Mitteilungen- 28 E-Mail-Nachrichten- WhatsApp-Chatverlauf- 24 Bildbeweise- TEIL 6 Folgeschäden (§§ 280, 281, 286 BGB)
+Online-Dokumentation:
+https://consumer-violations-evidence.streamlit.app/
+Erstellt: 01.02.2026 | Dokumentumfang: 116 Seiten | Online-Dokumentation: https://consumer-violations-evidence.streamlit.app/
+Seite 116/116
+
+--- Alle Dateien und alle Bilder (even images) sind gelabelt. Vollständiges integriertes Register im Stil dieser DOKUMENTATION: INTEGRIERTE-DOKUMENTATION.txt. Siehe auch: README-LABELS.txt | FILE-INDEX.txt | LABELS-CHECKLIST.txt | images/00-INDEX-BY-FILENAME.txt | images/IMAGE-MANIFEST.txt ---

@@ -1,0 +1,22 @@
+================================================================================
+  LABELS — allcomplaints/ (E-Mail-Exporte + Anhänge für Beschwerde-Portale)
+  Zweck: Spiegel der Korrespondenz als .txt + Anhänge; INBOX-Übersicht. Siehe ../FILE-INDEX.txt
+================================================================================
+
+index.html
+  INBOX-Tabelle: E-Mails sortiert mit Links auf .txt-Dateien in diesem Ordner (Subject, From, To, Date, Size). Stand 2/06/2026.
+
+*.txt (z. B. 20251119-Order #15073 confirmed-81388.txt)
+  Plain-Text-Export einer E-Mail. Namensformat: YYYYMMDD-Subject-XXXXX.txt. Entspricht Inhalten in ../emails/*.eml und Root-*.txt.
+
+Attachments/
+  Refund policy.pdf | Terms of service.pdf (Made in Market)
+
+Attachments-1/ … Attachments-9/
+  Attachments-1, 2, 3, 5, 6, 7, 8, 9: Refund policy.pdf | Terms of service.pdf.
+  Attachments-4: WhatsApp Chat with Made in Market.zip (Chat-Export als Anhang). Anhänge aus Beschwerde-E-Mails.
+
+LABELS.txt
+  Dieses Dokument — Kurzreferenz.
+
+================================================================================

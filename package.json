@@ -1,0 +1,20 @@
+{
+  "scripts": {
+    "pdf:legal": "node generate-dossier-pdf.js",
+    "pdf:code": "node generate-dossier-pdf.js --code",
+    "pdf:code:strict": "node generate-dossier-pdf.js --code --strict",
+    "pdf:visual": "node generate-dossier-pdf.js --visual",
+    "pdf:visual:pagedjs": "node generate-dossier-pdf.js --visual --pagedjs",
+    "pdf:visual:puppeteer": "node generate-dossier-pdf.js --visual --puppeteer",
+    "pdf:project": "node generate-dossier-pdf.js --code --source . --output .\\Settlement-Project-Code-Documentation.pdf"
+  },
+  "dependencies": {
+    "puppeteer": "^24.37.2"
+  },
+  "devDependencies": {
+    "git2pdf": "^2.4.0",
+    "pagedjs": "^0.4.3",
+    "playwright": "^1.58.2",
+    "sharp": "^0.34.5"
+  }
+}

@@ -1,0 +1,34 @@
+================================================================================
+  LABELS-CHECKLIST — Verifikation: Alle Dateien und alle Bilder gelabelt
+  Kurzprüfung: Jeder Bereich hat eine Label-Referenz. Einstieg: README-LABELS.txt
+================================================================================
+
+[✓] ROOT
+      FILE-INDEX.txt Abschnitte 1–3, 7  |  README-LABELS.txt  |  ROOT-IMAGES-LABELS.txt
+      Jede Root-Datei (HTML, PDF, CSS, JS, PS1, .txt, Bilder) in FILE-INDEX oder ROOT-IMAGES-LABELS.
+
+[✓] IMAGES (even images) — 29 Bilder
+      images/00-INDEX-BY-FILENAME.txt   → 29 Zeilen (Dateiname | Label)
+      images/IMAGE-MANIFEST.txt         → Pro Bild: vollständiges Label + Rechtsbezug
+      images/LABELS.txt                 → Bild 1–24 + Zusatz nach Kategorie
+      Verbraucherschutz-Verstoßbericht.html  → Jedes eingebettete Bild: alt, title, figcaption
+      report-teil5-bildbeweise.html     → Alle 24 + 5 Zusatzbilder: alt, title, figcaption
+
+[✓] DATA
+      data/LABELS.txt  |  FILE-INDEX Abschnitt 4  |  Jede .md mit LABEL-Zeile
+
+[✓] EMAILS
+      emails/INDEX.txt  |  FILE-INDEX Abschnitt 6  |  Jede .eml kategorisiert
+
+[✓] ALLCOMPLAINTS
+      allcomplaints/LABELS.txt  |  allcomplaints/index.html (Kommentar)  |  FILE-INDEX Abschnitt 8
+
+[✓] BACKUP / OLD BACKUPS / consumer-violations-evidence / repo_temp
+      BACKUP/LABELS.txt  |  FILE-INDEX Abschnitt 9
+
+[✓] DOKUMENTATION
+      DOKUMENTATION.txt Zeile 2–3 und Ende  → Verweis auf README-LABELS, FILE-INDEX, LABELS-CHECKLIST, images/*.txt
+
+================================================================================
+  Master: FILE-INDEX.txt. Bilder: images/00-INDEX-BY-FILENAME.txt + IMAGE-MANIFEST.txt + HTML.
+================================================================================

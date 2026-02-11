@@ -1,0 +1,219 @@
+================================================================================
+  FILE-INDEX — Verbraucherschutz-Verstoßbericht
+  Master-Index: Jede Datei/Ordner mit klarer Bezeichnung und Zweck (Labels).
+  Nutzung: In diesem Dokument nach Dateinamen oder Inhalt suchen für Rolle und Bedeutung.
+  Einstieg für „wo ist was gelabelt?“: README-LABELS.txt (inkl. alle Bilder / even images).
+  Stand: 06.02.2026
+================================================================================
+
+---- 1. HAUPTBERICHT & PDF ----
+Verbraucherschutz-Verstoßbericht.html   Hauptbericht (Cover, TOC, TEIL 1–4, iframe TEIL 5). Öffnen im Browser für Anzeige und Druck/PDF.
+Verbraucherschutz-Verstossbericht.pdf    Ausgabe-PDF (ASCII-Name); wird von PDF-erzeugen.ps1 erzeugt.
+Verbraucherschutz-Verstoßbericht.pdf     Optionales PDF mit Umlaut im Namen (falls manuell gespeichert).
+report-teil5-bildbeweise.html            TEIL 5: Nur Bildbeweise (24 + 5 Zusatzbilder). Wird im Hauptbericht per iframe eingebunden.
+report-styles.css                        Stylesheet für alle Report-HTML-Seiten (Druck, Typografie, Beweise).
+report-print.js                          Druck-/PDF-Logik (Button „Als PDF speichern“, Druckoptimierung).
+
+---- 2. SKRIPTE & ANLEITUNGEN ----
+PDF-erzeugen.ps1                         PowerShell-Skript: Erzeugt Verbraucherschutz-Verstossbericht.pdf via Edge Headless.
+PDF-ANLEITUNG.txt                        Anleitung: PDF manuell (Browser Drucken → Als PDF) oder automatisch (PowerShell).
+DOKUMENTATION.txt                        Vollständige Quell-Dokumentation des Berichts (~115 Seiten Inhalt, 7 Verstöße, 28 E-Mails, 24 Bilder).
+
+---- 3. INDEX & SONSTIGE ROOT ----
+README-LABELS.txt                        Einstieg: Wo sind alle Dateien/Bilder gelabelt? Verweis auf FILE-INDEX + images/*.txt + HTML alt/title/figcaption.
+LABELS-CHECKLIST.txt                     Kurzprüfung: Alle Bereiche (Root, images, data, emails, allcomplaints, BACKUP) bestätigt gelabelt.
+index.html                               INBOX-Übersicht (Tabelle E-Mails mit Links zu .txt-Exporten); Datum 2/06/2026.
+WhatsApp Chat with Made in Market.txt    Exportierter WhatsApp-Chat mit Made in Market (TEIL 4 Referenz).
+ROOT-IMAGES-LABELS.txt                   Labels aller Bilddateien im Root (Kopien); Originale in images/ (siehe Abschnitt 5).
+
+---- 4. DATA/ — EML-EXTRAKTE (formelle Mitteilungen) ----
+data/eml_extract_default_notice_2026_01_20.md    Verzugserklärung (ORDER #16045 – 246 LITERS – DECLARATION OF DEFAULT), 20.01.2026. TEIL 2 Dok. 1.
+data/eml_extract_refund_rejection_2026_01_20.md  Ablehnung einseitige Rückerstattung / Notice of Regulatory Action, 20.01.2026. TEIL 2 Dok. 2.
+data/eml_extract_binding_confirmation_2026_01_22.md  Verbindliche Bestätigung – wiederhergestelltes Abonnement, 22.01.2026. TEIL 2 Dok. 3.
+data/LABELS.txt                           Kurzreferenz aller drei EML-Extrakte mit Inhalt und Quelle.
+
+---- 5. IMAGES/ — BILDBEWEISE (TEIL 5) ----
+  Jedes Bild (even images): eine Zeile in images/00-INDEX-BY-FILENAME.txt (Dateiname | Label); Volltext in IMAGE-MANIFEST.txt; im HTML alt + title + figcaption.
+  Kategorie „Versandrichtlinie / Inbox / Revolut“ (Bilder 1–13):
+images/inbox_harassment_confirm_cancel.png        Bild 1 — Posteingang: Bestätigen/Stornieren-Bombardement (Jan. 2026).
+images/revolut_transactions_charge_refund_1.png   Bild 2 — Revolut: Abbuchungen/Rückerstattungen 16.–26. Jan. 2026.
+images/revolut_transactions_charge_refund_2.png   Bild 3 — Revolut: 24. Jan. Abbuchungen und Rückerstattung.
+images/revolut_transactions_charge_refund_3.png   Bild 4 — Revolut: 25.–28. Jan. Abbuchungs-/Rückerstattungszyklus.
+images/revolut_transactions_charge_refund_4.png   Bild 5 — Revolut: 24.–25. Jan. Abbuchungen und Rückerstattung.
+images/revolut_transactions_charge_refund_5.png   Bild 6 — Revolut: bevorstehende Rückerstattung / Einbehalt (1. Feb. 2026).
+images/shipping_policy_item12_back_down_feb2026.png  Bild 7 — Versandrichtlinie: Punkt 12 wieder unten (Feb. 2026).
+images/shipping_policy_pre_full_page.png         Bild 8 — Versandrichtlinie: Vollständige Seite (Punkt 12 in Mikrotext).
+images/shipping_policy_pre_hidden_clause.png     Bild 9 — Versandrichtlinie: versteckte Aufschlagsklausel.
+images/WhatsApp Image 2026-01-20 at 14.16.30 (1).jpeg  Bild 10 — AGB / Werbung „Kostenloser Versand“.
+images/WhatsApp Image 2026-01-20 at 15.21.08 (1).jpeg  Bild 11 — Versandrichtlinie NACH (Klausel nach oben).
+images/WhatsApp Image 2026-01-21 at 19.16.03 (1).jpeg  Bild 12 — Versandrichtlinie/Zusatz.
+images/WhatsApp Image 2026-01-21 at 19.21.13 (1).jpeg  Bild 13 — Versandrichtlinie/Zusatz.
+
+  Kategorie „Aufschlag-Beweise“ (Bilder 14–19):
+images/surcharge proof smaller order older.PNG    Bild 14 — Aufschlagsnachweis kleinere/ältere Bestellung.
+images/surcharge proof.PNG                        Bild 15 — Aufschlagsnachweis Bestellung #16045 (Gesamtpreis nicht auf Button).
+images/WhatsApp Image 2026-01-16 at 00.40.52.jpeg Bild 16 — Mitteilung Aufschlag nach Zahlung (16. Jan., 00:40).
+images/WhatsApp Image 2026-01-16 at 00.41.58.jpeg Bild 17 — Zahlungsbestätigung Revolut 473,85 EUR (16. Jan., 00:41).
+images/WhatsApp Image 2026-01-16 at 00.43.01 (1).jpeg  Bild 18 — Bestelldetails: Aufschlag angewendet (16. Jan., 00:43).
+images/WhatsApp Image 2026-01-16 at 00.43.39.jpeg Bild 19 — Bestellaufstellung: Restbetrag nach Zahlung (16. Jan.).
+
+  Kategorie „Produkt/Lieferung“ (Bilder 20–24):
+images/IMG-20251219-WA0010.jpg                    Bild 20 — Beschädigte/durchstochene Pakete (19. Dez. 2025).
+images/IMG-20251225-WA0001.jpg                    Bild 21 — Verdorbene Milch (25. Dez. 2025).
+images/IMG-20251225-WA0003.jpg                    Bild 22 — Kontaminiertes Produkt (25. Dez. 2025).
+images/IMG-20251225-WA0005.jpg                    Bild 23 — Ungenießbares Produkt (25. Dez. 2025).
+images/IMG-20251225-WA0007.jpg                    Bild 24 — Weiteres mangelhaftes Produkt (25. Dez. 2025).
+
+  Zusatzbeweise (in report-teil5-bildbeweise.html, nicht in 24 gezählt):
+images/WhatsApp Image 2026-01-16 at 00.45.18.jpeg Zusatz — Weitere Bestell-/Zahlungsdetails 16. Jan.
+images/2026-01-26-Call_Log_Made_in_Market_Screenshot.jpeg  Zusatz — Anrufprotokoll Made in Market (26. Jan.).
+images/IMG-20251211-WA0001.jpg                    Zusatz — WhatsApp-Evidenz 11. Dez. 2025.
+images/IMG-20251211-WA0002.jpg                    Zusatz — WhatsApp-Evidenz 11. Dez. 2025.
+images/IMG-20251211-WA0003.jpg                    Zusatz — WhatsApp-Evidenz 11. Dez. 2025.
+images/.gitkeep                                  Platzhalter (leer) für Versionskontrolle.
+images/00-INDEX-BY-FILENAME.txt                  Schnellnachschlag: pro Bild eine Zeile „Dateiname | Label“ (29 Bilder).
+images/LABELS.txt                                Kurzreferenz Bildbeweise (Bild 1–24 + Zusatz); siehe FILE-INDEX Abschnitt 5.
+images/IMAGE-MANIFEST.txt                       Vollständige Labels aller Bilder (ein Eintrag pro Bild mit exakter Bezeichnung und Verstoß-Bezug).
+
+  Root-Kopien (Duplikate von images/ für Zugriff außerhalb images/):
+IMG-20251211-WA0001.jpg, IMG-20251211-WA0002.jpg, IMG-20251211-WA0003.jpg  Wie oben (Zusatz).
+IMG-20251219-WA0010.jpg, IMG-20251225-WA0001.jpg, IMG-20251225-WA0003.jpg  Wie Bilder 20, 21, 22.
+IMG-20251225-WA0005.jpg, IMG-20251225-WA0007.jpg  Wie Bilder 23, 24.
+WhatsApp Image 2026-02-01 at 12.47.43.jpeg (+ (1), (2))  Weitere WhatsApp-Screenshots (1. Feb. 2026).
+
+---- 6. EMAILS/ — E-MAIL-ARCHIV (.eml) ----
+  Formelle rechtliche Mitteilungen (Verbraucher → Händler):
+emails/ORDER #16045 – 246 LITERS – DECLARATION OF DEFAULT (VERZUG) ... - 2026-01-20 1526.eml   Verzugserklärung.
+emails/ORDER #16045 REJECTION OF UNILATERAL REFUND - NOTICE OF REGULATORY ACTION ... - 2026-01-20 1817.eml  Ablehnung Rückerstattung.
+emails/Binding Confirmation – Reinstated Subscription Agreement ... - 2026-01-22 0800.eml     Verbindliche Bestätigung.
+
+  Bestellbestätigungen / Stornierungen (Händler):
+emails/Order #15073 confirmed ... - 2025-11-19 1907.eml
+emails/Order #15179 confirmed ... - 2025-11-26 1101.eml
+emails/Order #15341 confirmed ... - 2025-12-03 1102.eml
+emails/Order #15977 confirmed ... - 2026-01-10 1848.eml
+emails/Order #15977 has been canceled ... - 2026-01-15 1438.eml
+emails/Order #16045 confirmed ... - 2026-01-16 0035.eml
+emails/Order #16045 has been canceled ... - 2026-01-20 1529.eml
+emails/Order #16142 confirmed ... - 2026-01-24 1102.eml
+emails/Order #16142 has been canceled ... - 2026-01-24 1102.eml
+emails/Order #16144 confirmed ... - 2026-01-24 1102.eml
+emails/Order #16144 has been canceled ... - 2026-01-24 1102.eml
+emails/Order #16161 confirmed ... - 2026-01-25 1102.eml
+emails/Order #16161 has been canceled ... - 2026-01-25 1102.eml
+emails/Order #16245 confirmed ... - 2026-01-31 1102.eml
+emails/Order #16245 has been canceled ... - 2026-01-31 1102.eml
+
+  Abonnement / Updates / Versand:
+emails/Subscription order #15073 confirmed ... - 2025-11-19 1907.eml
+emails/Subscription order #15977 confirmed ... - 2026-01-10 1848.eml
+emails/🔄 Your Order #15073 has been updated ... - 2025-11-19 2309.eml
+emails/🔄 Your Order #15977 has been updated ... - 2026-01-10 2011.eml
+emails/🔄 Your Order #16045 has been updated ... - 2026-01-16 0037.eml
+emails/Your next subscription order is coming up ... (mehrere Daten)
+emails/Your subscription was successfully canceled ... - 2025-12-07 1421.eml
+emails/📦 Your order #15073 is on its way! ... - 2025-12-15 1244.eml
+emails/📦 Your order #15179 is on its way! ... - 2025-12-15 1244.eml
+emails/📦 Your order #15341 is on its way! ... - 2025-12-15 1245.eml
+
+  Marketing / Cart / Sonstiges:
+emails/Forgot to complete your purchase ... (2025-11-17, 2026-01-13, 2026-01-16)
+emails/Now with a 20% discount! - Your shopping cart is waiting ... - 2025-11-18 0704.eml
+emails/Now with 5% off! Your cart is waiting! ... (2026-01-14, 2026-01-16)
+emails/Last Chance for Christmas Delivery 🎄 ... - 2025-12-12 2254.eml
+emails/🎁 Countdown to Delivery Cutoff: 13 Days Left! ... - 2025-11-28 2304.eml
+emails/Message from Made in Market Orders 15073 and 15179 – Estimated Dispatch Date ... - 2025-11-26 1657.eml
+emails/Payment couldn't be processed for your upcoming subscription order ... - 2026-01-17 1101.eml
+emails/582527 is your code ... - 2026-01-26 0906.eml
+emails/630831 is your code ... - 2026-01-10 1841.eml
+
+  Kundennachrichten (Re: New customer message / Re: Order):
+emails/Re: New customer message on November 17, 2025 at 5 14 pm ... (Dolev/Support, mehrere Daten)
+emails/Re: Order #15341 confirmed ... - 2025-12-03 1128.eml
+emails/Re: 🔄 Your Order #15073 has been updated ... - 2025-11-20 1351.eml
+emails/Order Adjustment for This Week ... - 2025-12-08 1335.eml
+emails/.gitkeep   Platzhalter für Versionskontrolle.
+emails/INDEX.txt  Kurzreferenz E-Mails nach Kategorie; siehe FILE-INDEX Abschnitt 6.
+
+---- 7. ROOT .TXT — E-MAIL-EXPORTE (Plain-Text) ----
+  Format: YYYYMMDD-Subject-XXXXX.txt. Von index.html verlinkt. Siehe auch emails/*.eml für Originale.
+20251117-Forgot to complete your purchase_ Make your purcha-81307.txt    E-Mail-Export: Warenkorb-Erinnerung (17.11.2025).
+20251118-Now with a 20% discount! - Your shopping cart is w-81319.txt   E-Mail-Export: 20 % Rabatt Werbung (18.11.2025).
+20251118-Re_New customer message on November 17, 2025 at 5_-81335.txt   E-Mail-Export: Re Kundennachricht 17.11. (18.11.2025).
+20251119-Order #15073 confirmed-81388.txt                              E-Mail-Export: Bestellung #15073 bestätigt (19.11.2025).
+20251119-Re_New customer message on November 17, 2025 at 5_-81385.txt  E-Mail-Export: Re Kundennachricht (19.11.2025).
+20251119-Subscription order #15073 confirmed-81387.txt                  E-Mail-Export: Abo #15073 bestätigt (19.11.2025).
+20251119-🔄 Your Order #15073 has been updated-81401.txt                 E-Mail-Export: Bestellung #15073 aktualisiert (19.11.2025).
+20251123-Your next subscription order is coming up-81499.txt            E-Mail-Export: Nächste Abo-Bestellung (23.11.2025).
+20251126-Message from Made in Market Orders 15073 and 15179-81614.txt   E-Mail-Export: Nachricht Versand 15073/15179 (26.11.2025).
+20251126-Order #15179 confirmed-81597.txt                               E-Mail-Export: Bestellung #15179 bestätigt (26.11.2025).
+20251128-🎁 Countdown to Delivery Cutoff_ 13 Days Left!-81700.txt       E-Mail-Export: Countdown Lieferung (28.11.2025).
+20251130-Your next subscription order is coming up-81737.txt             E-Mail-Export: Nächste Abo-Bestellung (30.11.2025).
+20251203-Order #15341 confirmed-81851.txt                               E-Mail-Export: Bestellung #15341 bestätigt (03.12.2025).
+20251207-Your next subscription order is coming up-81995.txt            E-Mail-Export: Nächste Abo-Bestellung (07.12.2025).
+20251207-Your subscription was successfully canceled-82001.txt         E-Mail-Export: Abo gekündigt (07.12.2025).
+20251209-Re_New customer message on November 17, 2025 at 5_-82049.txt  E-Mail-Export: Re Kundennachricht (09.12.2025).
+20251211-Re_New customer message on November 17, 2025 at 5_-82136.txt   E-Mail-Export: Re Kundennachricht (11.12.2025).
+20251212-Last Chance for Christmas Delivery 🎄-82202.txt                E-Mail-Export: Last Chance Weihnachtslieferung (12.12.2025).
+20251215-Re_New customer message on November 17, 2025 at 5_-82268.txt  E-Mail-Export: Re Kundennachricht (15.12.2025).
+20251215-📦 Your order #15073 is on its way!-82255.txt                  E-Mail-Export: Bestellung #15073 unterwegs (15.12.2025).
+20251215-📦 Your order #15179 is on its way!-82256.txt                  E-Mail-Export: Bestellung #15179 unterwegs (15.12.2025).
+20251215-📦 Your order #15341 is on its way!-82257.txt                  E-Mail-Export: Bestellung #15341 unterwegs (15.12.2025).
+20260110-630831 is your code-83204.txt                                  E-Mail-Export: Code 630831 (10.01.2026).
+20260110-Order #15977 confirmed-83206.txt                              E-Mail-Export: Bestellung #15977 bestätigt (10.01.2026).
+20260110-Subscription order #15977 confirmed-83205.txt                   E-Mail-Export: Abo #15977 bestätigt (10.01.2026).
+20260110-🔄 Your Order #15977 has been updated-83208.txt                 E-Mail-Export: Bestellung #15977 aktualisiert (10.01.2026).
+20260113-Forgot to complete your purchase_ Make your purcha-83319.txt E-Mail-Export: Warenkorb-Erinnerung (13.01.2026).
+20260114-Now with 5% off! Your cart is waiting!-83335.txt              E-Mail-Export: 5 % Rabatt Werbung (14.01.2026).
+20260114-Your next subscription order is coming up-83332.txt            E-Mail-Export: Nächste Abo-Bestellung (14.01.2026).
+20260115-Order #15977 has been canceled-83387.txt                       E-Mail-Export: Bestellung #15977 storniert (15.01.2026).
+20260116-Forgot to complete your purchase_ Make your purcha-83409.txt  E-Mail-Export: Warenkorb-Erinnerung (16.01.2026).
+20260116-Now with 5% off! Your cart is waiting!-83429.txt               E-Mail-Export: 5 % Rabatt Werbung (16.01.2026).
+20260116-Order #16045 confirmed-83407.txt                              E-Mail-Export: Bestellung #16045 bestätigt (16.01.2026).
+20260116-🔄 Your Order #16045 has been updated-83408.txt                E-Mail-Export: Bestellung #16045 aktualisiert (16.01.2026).
+20260117-Payment couldn't be processed for your upcoming su-83460.txt   E-Mail-Export: Zahlung Abo fehlgeschlagen (17.01.2026).
+20260120-ORDER #16045 - 246 LITERS - DECLARATION OF DEFAULT-83566.txt   E-Mail-Export: VERZUGSERKLÄRUNG #16045 (20.01.2026) — TEIL 2 Dok. 1.
+20260120-Order #16045 has been canceled-83567.txt                       E-Mail-Export: Bestellung #16045 storniert (20.01.2026).
+20260121-Your next subscription order is coming up-83600.txt            E-Mail-Export: Nächste Abo-Bestellung (21.01.2026).
+20260124-Order #16142 confirmed-83716.txt                              E-Mail-Export: Bestellung #16142 bestätigt (24.01.2026).
+20260124-Order #16142 has been canceled-83717.txt                       E-Mail-Export: Bestellung #16142 storniert (24.01.2026).
+20260124-Order #16144 confirmed-83718.txt                              E-Mail-Export: Bestellung #16144 bestätigt (24.01.2026).
+20260124-Order #16144 has been canceled-83719.txt                       E-Mail-Export: Bestellung #16144 storniert (24.01.2026).
+20260125-Order #16161 confirmed-83742.txt                              E-Mail-Export: Bestellung #16161 bestätigt (25.01.2026).
+20260125-Order #16161 has been canceled-83743.txt                       E-Mail-Export: Bestellung #16161 storniert (25.01.2026).
+20260126-582527 is your code-83773.txt                                  E-Mail-Export: Code 582527 (26.01.2026).
+20260128-Your next subscription order is coming up-83850.txt            E-Mail-Export: Nächste Abo-Bestellung (28.01.2026).
+20260131-Order #16245 confirmed-83963.txt                               E-Mail-Export: Bestellung #16245 bestätigt (31.01.2026).
+20260131-Order #16245 has been canceled-83964.txt                       E-Mail-Export: Bestellung #16245 storniert (31.01.2026).
+20260203-Your subscription was successfully canceled-84059.txt          E-Mail-Export: Abo gekündigt (03.02.2026).
+DOKUMENTATION.txt                        Siehe Abschnitt 2 — Quell-Dokumentation.
+FILE-INDEX.txt                           Dieses Dokument — Master-Index aller Labels.
+PDF-ANLEITUNG.txt                        Siehe Abschnitt 2 — PDF-Anleitung.
+WhatsApp Chat with Made in Market.txt    Siehe Abschnitt 3 — WhatsApp-Chat-Export (TEIL 4).
+
+---- 8. ALLCOMPLAINTS/ ----
+  Zweck: Spiegel der E-Mail-Exporte + Anhänge für Beschwerde-Portale. index.html = INBOX-Tabelle.
+allcomplaints/index.html                 INBOX-Tabelle (E-Mails mit Links auf .txt in diesem Ordner); Stand 2/06/2026.
+allcomplaints/LABELS.txt                  Kurzreferenz Struktur und Dateitypen in allcomplaints/.
+allcomplaints/*.txt                       Plain-Text-Exporte (gleiche Namen wie Root, z. B. 20251119-Order #15073 confirmed-81388.txt).
+allcomplaints/Attachments/               Refund policy.pdf | Terms of service.pdf (Made in Market).
+allcomplaints/Attachments-1/             Refund policy.pdf | Terms of service.pdf
+allcomplaints/Attachments-2/             Refund policy.pdf | Terms of service.pdf
+allcomplaints/Attachments-3/             Refund policy.pdf | Terms of service.pdf
+allcomplaints/Attachments-4/             WhatsApp Chat with Made in Market.zip (Chat-Export Anhang)
+allcomplaints/Attachments-5/             Refund policy.pdf | Terms of service.pdf
+allcomplaints/Attachments-6/             Refund policy.pdf | Terms of service.pdf
+allcomplaints/Attachments-7/             Refund policy.pdf | Terms of service.pdf
+allcomplaints/Attachments-8/             Refund policy.pdf | Terms of service.pdf
+allcomplaints/Attachments-9/             Refund policy.pdf | Terms of service.pdf
+
+---- 9. BACKUP / OLD BACKUPS / CONSUMER-VIOLATIONS-EVIDENCE / REPO_TEMP ----
+BACKUP/                                  Sicherungskopie: .eml, .pdf, .md, .py (Streamlit-App), data/, components/, views/, utils/.
+BACKUP/LABELS.txt                        Vollständige Labels/Struktur von BACKUP/ (Dateitypen, wichtige Dateien, Zweck).
+OLD BACKUPS/                             Nur __pycache__ mit .pyc (kompilierte Python-Module); ältere Sicherung.
+consumer-violations-evidence/            Spiegel von BACKUP/ — Streamlit-App für https://consumer-violations-evidence.streamlit.app/
+repo_temp/                               Temporäre Repo-Kopie; gleiche Struktur wie BACKUP/.
+
+================================================================================
+  ENDE FILE-INDEX
+================================================================================

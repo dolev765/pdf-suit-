@@ -1,0 +1,81 @@
+Subject: Payment couldn’t be processed for your upcoming subscription order
+From: Made in Market <info@madeinmarket.eu>
+Date: 17/01/2026, 11:01
+To: dolev.tenenboim@gmail.com
+
+
+Made in Market
+
+
+    Your payment couldn’t be processed for your subscription
+
+Update your payment method to avoid a delay in receiving your 
+subscription order.
+
+Update payment method 
+<https://account.madeinmarket.eu/profile?paymentMethodId=58c95c732115e241622b032231062400&paymentMethodView=edit> 
+
+
+or Manage your subscription 
+<https://account.madeinmarket.eu/pages/6971b1a1-27f6-4c27-b8b0-3009fd3b921d/subscriptions/25259049284> 
+
+
+
+      Order summary
+
+	Skimmed Milk Lactose Free - 1L × 70 Deliver every week, 10% off
+	
+
+€123,20
+
+	
+
+Subtotal
+
+	*€123,20*
+
+Shipping
+
+	*€0,00*
+
+Taxes
+
+	*€8,06*
+
+Total
+
+	*€123,20 EUR*
+
+
+      Customer information
+
+
+        Shipping address
+
+Dolev Tenenboim
+Lyoner str 52 g
+60528 Frankfurt am main
+Germany
+
+	
+
+
+        Billing address
+
+Dolev Tenenboim
+Lyoner str 52 g
+60528 Frankfurt am main
+Germany
+
+
+        Payment
+
+Mastercard ending with 3450
+
+
+        Shipping method
+
+FREE Shipping - UPS Standard®
+
+If you have any questions, reply to this email or contact us at 
+info@madeinmarket.eu <mailto:info@madeinmarket.eu>

@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<!-- FILE: Gerichtsdossier / Power Dossier — Executive Summary & Evidence for Court. Pages 1–4 Road Map + Verstöße + Folgeschäden + Rechtliche Mitteilungen. -->
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerichtsdossier — Verbraucherschutz Made in Market / IMPECCABLE PLACE</title>
+  <link rel="stylesheet" href="../report-styles.css">
+  <style>
+    .dossier-label { font-size: 0.75rem; letter-spacing: 0.2em; color: var(--ink-light); margin-bottom: 0.5rem; text-transform: uppercase; }
+    .roadmap-section { margin-bottom: 1.5rem; }
+    .page-break { page-break-before: always; }
+    .evidence-img { 
+      display: block; 
+      max-width: 100%; 
+      width: 100%; 
+      height: auto; 
+      margin: 1rem 0; 
+      border: 1px solid #ccc; 
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      page-break-inside: avoid;
+    }
+    .revolut-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      margin: 1rem 0;
+      page-break-inside: avoid;
+      width: 100%;
+    }
+    .revolut-grid figure {
+      margin: 0;
+      page-break-inside: avoid;
+      width: 100%;
+    }
+    .revolut-grid .evidence-img {
+      width: 100%;
+      height: auto;
+      margin: 0;
+      max-height: 80vh;
+      object-fit: contain;
+    }
+    .revolut-full-width {
+      width: 100%;
+      margin: 1rem 0;
+      page-break-inside: avoid;
+    }
+    .revolut-full-width .evidence-img {
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      max-height: 90vh;
+      object-fit: contain;
+      margin: 0;
+    }
+    .revolut-bild2-page {
+      width: 100%;
+      margin: 1rem 0;
+      page-break-inside: avoid;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .revolut-bild2-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+      width: 100%;
+      flex: 1;
+      min-height: 0;
+    }
+    .revolut-bild2-pair figure {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+    .revolut-bild2-pair .evidence-img {
+      width: 100%;
+      height: auto;
+      max-height: 55vh;
+      object-fit: contain;
+      margin: 0;
+    }
+    .revolut-bild2-caption {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      padding: 1rem 0.75rem;
+      margin-top: 0.5rem;
+      background: #f8f8f6;
+      border: 1px solid #e0e0e0;
+      border-left: 4px solid #2c2c2c;
+      color: #1a1a1a;
+      text-align: justify;
+    }
+    .article-intro {
+      margin: 0.75rem 0 1rem;
+      padding: 0.9rem 1rem;
+      border: 1px solid #deded9;
+      border-left: 4px solid #2c2c2c;
+      background: #f7f7f5;
+    }
+    .article-intro .article-title {
+      margin-top: 0;
+    }
+    .section > h2 {
+      letter-spacing: 0.02em;
+    }
+    .article-num {
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .article-title {
+      line-height: 1.32;
+    }
+    .summary-box {
+      border-left: 4px solid #2c2c2c;
+      background: #f7f7f4;
+    }
+    table th {
+      background: #ededeb;
+    }
+    table tbody tr:nth-child(even) td {
+      background: #fbfbfa;
+    }
+    #summary .finding {
+      line-height: 1.55;
+    }
+    .evidence-landscape {
+      margin: 0;
+      padding: 0;
+      page: landscape-full;
+      position: relative;
+      display: block;
+      overflow: hidden;
+      break-before: page;
+      break-after: page;
+      page-break-before: always;
+      page-break-after: always;
+      page-break-inside: avoid;
+    }
+    .evidence-landscape-wrapper {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+    .evidence-landscape .evidence-img {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      object-fit: fill;
+      display: block;
+    }
+    .evidence-landscape .evidence-caption {
+      display: none;
+    }
+    .image-fullpage-auto {
+      margin: 0;
+      padding: 0;
+      position: relative;
+      display: block;
+      overflow: hidden;
+      break-before: page;
+      break-after: page;
+      page-break-before: always;
+      page-break-after: always;
+      page-break-inside: avoid;
+      background: #fff;
+    }
+    .image-fullpage-portrait {
+      page: full-image-portrait;
+    }
+    .image-fullpage-landscape {
+      page: full-image-landscape;
+    }
+    .image-fullpage-auto .evidence-img {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      object-fit: fill;
+      object-position: center center;
+      display: block;
+      background: #fff;
+    }
+    .image-fullpage-auto .evidence-caption {
+      display: none;
+    }
+    .inbox-fullpage {
+      margin: 0;
+      padding: 0;
+      position: relative;
+      display: block;
+      overflow: hidden;
+      break-before: page;
+      break-after: page;
+      page-break-before: always;
+      page-break-after: always;
+      page-break-inside: avoid;
+      background: #fff;
+      page: full-image-portrait;
+    }
+    .inbox-fullpage .evidence-img {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      object-fit: fill;
+      object-position: center center;
+      display: block;
+      background: #fff;
+    }
+    .inbox-fullpage .evidence-caption {
+      display: none;
+    }
+    @page {
+      size: A4 portrait;
+      margin: 10mm !important;
+    }
+    @page landscape-full {
+      size: A4 landscape;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    @page full-image-portrait {
+      size: A4 portrait;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    @page full-image-landscape {
+      size: A4 landscape;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    @media print {
+      * {
+        box-sizing: border-box !important;
+      }
+      html,
+      body {
+        -webkit-font-smoothing: antialiased !important;
+        text-rendering: optimizeLegibility !important;
+      }
+      body {
+        padding: 0 !important;
+        max-width: none !important;
+        width: auto !important;
+        margin: 0 !important;
+        font-size: 10.6pt !important;
+        line-height: 1.45 !important;
+      }
+      p,
+      li {
+        orphans: 3 !important;
+        widows: 3 !important;
+      }
+      h1,
+      h2,
+      h3,
+      h4 {
+        break-after: avoid-page !important;
+        page-break-after: avoid !important;
+      }
+      .section {
+        margin: 0 0 3.5mm 0 !important;
+        padding: 0 !important;
+        max-width: none !important;
+        width: auto !important;
+      }
+      .article {
+        margin: 0 0 4mm 0 !important;
+        padding: 0 !important;
+        page-break-inside: auto !important;
+        max-width: none !important;
+        width: auto !important;
+      }
+      .summary-box,
+      .notice-doc,
+      .chat-log,
+      .email-full,
+      table,
+      figure {
+        break-inside: avoid-page !important;
+      }
+      .section > h2 {
+        font-size: 1.16rem !important;
+        margin: 0 0 2.2mm 0 !important;
+        padding-bottom: 1.1mm !important;
+      }
+      .article-num {
+        font-size: 0.78rem !important;
+      }
+      .article-title {
+        font-size: 1.03rem !important;
+        margin: 1.1mm 0 1.6mm 0 !important;
+      }
+      .legal-basis {
+        font-size: 0.9rem !important;
+      }
+      .finding {
+        font-size: 0.95rem !important;
+        line-height: 1.44 !important;
+      }
+
+      /* === Images flow WITH text, fill available width === */
+      figure {
+        page-break-inside: auto !important;
+        margin: 2mm 0 !important;
+        padding: 0 !important;
+        text-align: center !important;
+        max-width: none !important;
+        width: 100% !important;
+      }
+      .evidence-img {
+        width: 100% !important;
+        height: auto !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: none !important;
+        box-shadow: none !important;
+      }
+      .evidence-caption {
+        font-size: 0.67rem !important;
+        margin: 0.8mm 0 0 0 !important;
+        padding: 0 !important;
+        line-height: 1.25 !important;
+        text-align: center !important;
+      }
+      table {
+        font-size: 0.9rem !important;
+        margin: 2.5mm 0 !important;
+      }
+      th,
+      td {
+        padding: 1.1mm 1.5mm !important;
+      }
+      th {
+        background: #ecece9 !important;
+      }
+      tbody tr:nth-child(even) td {
+        background: #f7f7f5 !important;
+      }
+
+      /* Revolut grid → 2-column, images together */
+      .revolut-grid {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 2mm !important;
+        margin: 2mm 0 !important;
+        padding: 0 !important;
+        page-break-inside: auto !important;
+        width: 100% !important;
+        max-width: none !important;
+      }
+      .revolut-grid figure {
+        margin: 0 !important;
+      }
+
+      /* Bild2 pair → side-by-side on one page */
+      .revolut-bild2-page {
+        margin: 2mm 0 !important;
+        padding: 0 !important;
+        page-break-inside: auto !important;
+        width: 100% !important;
+        max-width: none !important;
+      }
+      .revolut-bild2-pair {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 2mm !important;
+        width: 100% !important;
+        page-break-inside: auto !important;
+      }
+      .revolut-bild2-pair figure {
+        margin: 0 !important;
+      }
+      .revolut-bild2-caption {
+        font-size: 0.7rem !important;
+        line-height: 1.35 !important;
+        padding: 2.2mm 2.5mm !important;
+        margin: 1.2mm 0 0 0 !important;
+      }
+      .article-intro {
+        margin: 2.2mm 0 3mm 0 !important;
+        padding: 2.2mm 2.6mm !important;
+        page-break-inside: avoid !important;
+        border-color: #d7d7d2 !important;
+      }
+      #summary {
+        font-size: 10.6pt !important;
+      }
+      #summary ul {
+        margin: 1.4mm 0 2.2mm 4.5mm !important;
+      }
+      #summary li {
+        margin: 1.1mm 0 !important;
+      }
+      #summary table {
+        margin: 2.8mm 0 !important;
+      }
+      #summary .summary-box {
+        margin: 3mm 0 0 0 !important;
+        padding: 2.7mm 3mm !important;
+      }
+
+      /* === LANDSCAPE full-bleed evidence page === */
+      .evidence-landscape {
+        page: landscape-full !important;
+        break-before: page !important;
+        break-after: page !important;
+        page-break-before: always !important;
+        page-break-after: always !important;
+        page-break-inside: avoid !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;  /* Fill entire page */
+        height: 100% !important; /* Fill entire page */
+        max-width: none !important;
+        max-height: none !important;
+        min-width: 100% !important;
+        min-height: 100% !important;
+        display: block !important;
+        position: relative !important;
+        overflow: hidden !important;
+        background: transparent !important;
+      }
+      .evidence-landscape-wrapper {
+        width: 100% !important;  /* Fill entire parent container */
+        height: 100% !important; /* Fill entire parent container */
+        max-width: none !important;
+        max-height: none !important;
+        min-width: 100% !important;
+        min-height: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+        overflow: hidden !important;
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        bottom: 0 !important;
+      }
+      .evidence-landscape .evidence-img {
+        width: 100% !important;  /* STRETCH to fill entire container */
+        height: 100% !important; /* STRETCH to fill entire container */
+        max-width: none !important;
+        max-height: none !important;
+        min-width: 100% !important;
+        min-height: 100% !important;
+        object-fit: fill !important; /* STRETCH image to fill exact dimensions - FILL THE BLUE SPACE */
+        object-position: center center !important;
+        display: block !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: none !important;
+        box-sizing: border-box !important;
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        bottom: 0 !important;
+      }
+      .evidence-landscape .evidence-caption {
+        display: none !important;
+      }
+
+      /* Revolut full-width */
+      .revolut-full-width {
+        margin: 2mm 0 !important;
+        page-break-inside: auto !important;
+        width: 100% !important;
+        max-width: none !important;
+      }
+      .image-fullpage-auto {
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 210mm !important;  /* Default to A4 portrait */
+        height: 297mm !important;
+        max-width: 210mm !important;
+        max-height: 297mm !important;
+        min-width: 210mm !important;
+        min-height: 297mm !important;
+      }
+      /* === STRETCH ALL FULL-PAGE IMAGES TO EXACT A4 DIMENSIONS === */
+      .evidence-landscape,
+      .image-fullpage-landscape {
+        width: 297mm !important;  /* EXACT A4 landscape width */
+        height: 210mm !important; /* EXACT A4 landscape height */
+        max-width: 297mm !important;
+        max-height: 210mm !important;
+        min-width: 297mm !important;
+        min-height: 210mm !important;
+      }
+      .image-fullpage-portrait {
+        width: 210mm !important;  /* EXACT A4 portrait width */
+        height: 297mm !important; /* EXACT A4 portrait height */
+        max-width: 210mm !important;
+        max-height: 297mm !important;
+        min-width: 210mm !important;
+        min-height: 297mm !important;
+      }
+      .evidence-landscape-wrapper {
+        width: 297mm !important;  /* EXACT A4 landscape width */
+        height: 210mm !important; /* EXACT A4 landscape height */
+        max-width: 297mm !important;
+        max-height: 210mm !important;
+        min-width: 297mm !important;
+        min-height: 210mm !important;
+      }
+      /* STRETCH images to exact A4 dimensions - FILL mode */
+      .evidence-landscape .evidence-img,
+      .image-fullpage-auto .evidence-img,
+      .image-fullpage-landscape .evidence-img {
+        width: 297mm !important;  /* STRETCH landscape images to exact A4 landscape */
+        height: 210mm !important;
+        max-width: 297mm !important;
+        max-height: 210mm !important;
+        min-width: 297mm !important;
+        min-height: 210mm !important;
+        object-fit: fill !important; /* STRETCH to fill exact dimensions */
+        object-position: center center !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: none !important;
+        box-shadow: none !important;
+      }
+      /* Portrait images get portrait dimensions - STRETCHED TO FILL */
+      .image-fullpage-portrait .evidence-img {
+        width: 210mm !important;  /* STRETCH portrait images to exact A4 portrait */
+        height: 297mm !important;
+        max-width: 210mm !important;
+        max-height: 297mm !important;
+        min-width: 210mm !important;
+        min-height: 297mm !important;
+        object-fit: fill !important; /* STRETCH to fill exact dimensions */
+        object-position: center center !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: none !important;
+        box-shadow: none !important;
+      }
+      .image-fullpage-auto .evidence-caption {
+        display: none !important;
+      }
+      .inbox-fullpage {
+        page: full-image-portrait !important;
+        break-before: page !important;
+        break-after: page !important;
+        page-break-before: always !important;
+        page-break-after: always !important;
+        page-break-inside: avoid !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 210mm !important;
+        height: 297mm !important;
+        max-width: 210mm !important;
+        max-height: 297mm !important;
+        min-width: 210mm !important;
+        min-height: 297mm !important;
+        overflow: hidden !important;
+      }
+      .inbox-fullpage .evidence-img {
+        width: 210mm !important;
+        height: 297mm !important;
+        max-width: 210mm !important;
+        max-height: 297mm !important;
+        min-width: 210mm !important;
+        min-height: 297mm !important;
+        object-fit: fill !important;
+        object-position: center center !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: none !important;
+        box-shadow: none !important;
+      }
+      .inbox-fullpage .evidence-caption {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>

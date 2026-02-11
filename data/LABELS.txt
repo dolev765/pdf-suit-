@@ -1,0 +1,21 @@
+================================================================================
+  LABELS — data/ (EML-Extrakte, formelle Mitteilungen)
+  Alle Dateien hier sind Quellen für TEIL 2 des Verstoßberichts. Siehe ../FILE-INDEX.txt
+================================================================================
+
+eml_extract_default_notice_2026_01_20.md
+  Label: Verzugserklärung (TEIL 2 Dokument 1/3)
+  Inhalt: Vollständiger extrahierter Text der E-Mail "ORDER #16045 – 246 LITERS – DECLARATION OF DEFAULT (VERZUG)" vom 20.01.2026; inkl. Annex A (WhatsApp 17.01.2026). Quelle EML: emails/... ORDER #16045 ... - 2026-01-20 1526.eml
+
+eml_extract_refund_rejection_2026_01_20.md
+  Label: Ablehnung einseitige Rückerstattung (TEIL 2 Dokument 2/3)
+  Inhalt: Vollständiger extrahierter Text "ORDER #16045 REJECTION OF UNILATERAL REFUND – NOTICE OF REGULATORY ACTION" vom 20.01.2026. Quelle EML: emails/... REJECTION ... - 2026-01-20 1817.eml
+
+eml_extract_binding_confirmation_2026_01_22.md
+  Label: Verbindliche Bestätigung – wiederhergestelltes Abonnement (TEIL 2 Dokument 3/3)
+  Inhalt: Kurzer E-Mail-Text + Verweis auf Anhang PDF; vom 22.01.2026. Artikel V: Annahme durch Leistung oder schriftliche Antwort. Quelle EML: emails/Binding Confirmation ... - 2026-01-22 0800.eml
+
+LABELS.txt
+  Dieses Dokument — Kurzreferenz der drei EML-Extrakte.
+
+================================================================================
